@@ -1,0 +1,31 @@
+products in glossary: 30
+black_key_26_5         | Vz. 58 K                 | L9 | czech    | heavyTank  | czech:Cz32_Vz_58_Koncept | +crew/100 x1,custom/slot x1
+black_key_26_12        | M47 Improv.              | L8 | usa      | mediumTank | usa:A152_M_Project_2 | +crew/100 x1,custom/slot x1
+black_key_26_27        | ИСУ-152К                 | L8 | ussr     | AT-SPG     | ussr:R177_ISU_152K_BL10 | +crew/100 x1,custom/slot x1
+black_key_26_19        | Pz. 58                   | L8 | germany  | mediumTank | germany:G119_Panzer58 | +crew/100 x1,custom/slot x1
+black_key_26_13        | WZ-111 6                 | L8 | china    | heavyTank  | china:Ch58_111_Vz51 | +crew/100 x1,custom/slot x1
+black_key_26_26        | 703 II (122)             | L8 | ussr     | heavyTank  | ussr:R165_Object_703_II | +crew/100 x1,custom/slot x1
+black_key_26_11        | Noir                     | L8 | usa      | heavyTank  | usa:A141_M_IV_Y_MT_BF | +crew/100 x1,custom/slot x1
+black_key_26_28        | Чёрный ворон             | L8 | ussr     | mediumTank | ussr:R180_Object_274_A_MT_BF | +crew/100 x1,custom/slot x1
+black_key_26_15        | Fantôme                  | L8 | france   | mediumTank | france:F19_Lorraine40t_02 | +crew/100 x1,custom/slot x1
+black_key_26_30        | Drakkar                  | L8 | sweden   | heavyTank  | sweden:S32_Bofors_Tornvagn_MT_BF | +crew/100 x1,custom/slot x1
+black_key_26_14        | Škoda T 27               | L8 | czech    | mediumTank | czech:Cz13_T_27 | +crew/100 x1,custom/slot x1
+black_key_26_9         | TL-1 LPC                 | L8 | usa      | mediumTank | usa:A127_TL_1_LPC | +crew/100 x1,custom/slot x1
+black_key_26_16        | M4A1 Rev.                | L8 | france   | mediumTank | france:F73_M4A1_Revalorise | +crew/100 x1,custom/slot x1
+black_key_26_17        | AMX M4 49                | L8 | france   | heavyTank  | france:F74_AMX_M4_1949 | +crew/100 x1,custom/slot x1
+black_key_26_29        | Lansen C                 | L8 | sweden   | mediumTank | sweden:S26_Lansen_C | +crew/100 x1,custom/slot x1
+black_key_26_23        | Centurion 5/1            | L8 | uk       | mediumTank | uk:GB94_Centurion_Mk5-1_RAAC | +crew/100 x1,custom/slot x1
+black_key_26_18        | Somua SM                 | L8 | france   | heavyTank  | france:F84_Somua_SM | +crew/100 x1,custom/slot x1
+black_key_26_10        | T42                      | L8 | usa      | mediumTank | usa:A136_T42 | +crew/100 x1,custom/slot x1
+black_key_26_20        | M 41 90 mm               | L8 | germany  | lightTank  | germany:G120_M41_90 | +crew/100 x1,custom/slot x1
+black_key_26_24        | ИС-3 с МЗ                | L8 | ussr     | heavyTank  | ussr:R115_IS-3_auto | +crew/100 x1,custom/slot x1
+black_key_26_2         | Schneider Oie            | L8 | france   | AT-SPG     | france:F128_Schneider_90_105_DCA_Oie | +crew/100 x1,custom/slot x1
+black_key_26_21        | E 75 TS                  | L8 | germany  | heavyTank  | germany:G143_E75_TS | +crew/100 x1,custom/slot x1
+black_key_26_8         | T26E5                    | L8 | usa      | heavyTank  | usa:A117_T26E5 | +crew/100 x1,custom/slot x1
+black_key_26_25        | СТГ                      | L8 | ussr     | mediumTank | ussr:R146_STG | +crew/100 x1,custom/slot x1
+black_key_26_4         | GSOR 1010                | L8 | uk       | mediumTank | uk:GB121_GSOR_1010_FB | +crew/100 x1,custom/slot x1
+black_key_26_7         | К-91-122                 | L9 | ussr     | mediumTank | ussr:R173_K_91_2_122 | +crew/100 x1,custom/slot x1
+black_key_26_22        | GSOR 1008                | L8 | uk       | AT-SPG     | uk:GB109_GSOR_1008 | +crew/100 x1,custom/slot x1
+black_key_26_3         | Mistral                  | L8 | france   | mediumTank | france:F116_Bat_Chatillon_Bourrasque_02 | +crew/100 x1,custom/slot x1
+black_key_26_1         | WZ-120G FT               | L9 | china    | AT-SPG     | china:Ch40_WZ120G_FT | +crew/100 x1,custom/slot x1
+black_key_26_6         | M-VII-Y                  | L8 | usa      | heavyTank  | usa:A157_M_VII_Y | +crew/100 x1,custom/slot x1

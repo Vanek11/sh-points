@@ -1,0 +1,6314 @@
+{
+ "generated_msk": "2026-11-29T02:53:40.290809+03:00",
+ "sprint": {
+  "sprint_id": 25,
+  "sprint_start_date": 1795402800,
+  "sprint_end_date": 1796007600,
+  "sprint_number": 4,
+  "sprint_type": "MANEUVERS"
+ },
+ "slots": {
+  "1": {
+   "msk": "14:00-16:00"
+  },
+  "2": {
+   "msk": "15:00-17:00"
+  },
+  "3": {
+   "msk": "16:00-18:00"
+  },
+  "4": {
+   "msk": "17:00-19:00"
+  },
+  "5": {
+   "msk": "18:00-20:00"
+  },
+  "6": {
+   "msk": "19:00-21:00"
+  },
+  "7": {
+   "msk": "20:00-22:00"
+  },
+  "8": {
+   "msk": "21:00-23:00"
+  },
+  "9": {
+   "msk": "22:00-00:00"
+  }
+ },
+ "own_clan_id": 57776,
+ "clans": [
+  {
+   "place": 54,
+   "tag": "52EZ",
+   "name": "Elite Zippers",
+   "fame_points": 5949782,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "8": 1,
+    "3": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 17:16"
+  },
+  {
+   "place": 58,
+   "tag": "_B_M_",
+   "name": "_BERSERK MOTIVE_",
+   "fame_points": 5771080,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 17:45"
+  },
+  {
+   "place": 91,
+   "tag": "PWNZ",
+   "name": "POWERFULLY OWNS",
+   "fame_points": 4373760,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:26"
+  },
+  {
+   "place": 167,
+   "tag": "-ESQ-",
+   "name": "The Extermination Squad",
+   "fame_points": 3098751,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:51"
+  },
+  {
+   "place": 218,
+   "tag": "PAIKA",
+   "name": "PAiKA",
+   "fame_points": 2532459,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:13"
+  },
+  {
+   "place": null,
+   "tag": "FC-DV",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:00"
+  },
+  {
+   "place": null,
+   "tag": "_KYH_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:50"
+  },
+  {
+   "place": null,
+   "tag": "BRASC",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:41"
+  },
+  {
+   "place": null,
+   "tag": "FEN0",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:36"
+  },
+  {
+   "place": null,
+   "tag": "OKGO",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:35"
+  },
+  {
+   "place": null,
+   "tag": "RM-PK",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:32"
+  },
+  {
+   "place": null,
+   "tag": "OGBOY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:29"
+  },
+  {
+   "place": null,
+   "tag": "DEKAH",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:20"
+  },
+  {
+   "place": null,
+   "tag": "CORM5",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:18"
+  },
+  {
+   "place": null,
+   "tag": "LGSY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#3 16:00-18:00",
+   "inferred_windows": {
+    "3": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 17:12"
+  },
+  {
+   "place": 1,
+   "tag": "IGASI",
+   "name": "Себе — честь, Родине — слава!",
+   "fame_points": 92075844,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 1,
+    "4": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:05"
+  },
+  {
+   "place": 6,
+   "tag": "RR222",
+   "name": "RR222",
+   "fame_points": 38824500,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "9": 13,
+    "8": 2,
+    "3": 2,
+    "4": 1
+   },
+   "battles_seen": 18,
+   "last_battle_msk": "28.11 18:21"
+  },
+  {
+   "place": 9,
+   "tag": "XFOX",
+   "name": "XFOX",
+   "fame_points": 19858082,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 2,
+    "4": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 18:18"
+  },
+  {
+   "place": 23,
+   "tag": "LN-TR",
+   "name": "House of the Lannisters",
+   "fame_points": 9225722,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 2,
+    "4": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 18:49"
+  },
+  {
+   "place": 24,
+   "tag": "AYJL",
+   "name": "Аульное братство",
+   "fame_points": 9006807,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:31"
+  },
+  {
+   "place": 25,
+   "tag": "XOMKA",
+   "name": "UnioN of SkilleD HamsterS",
+   "fame_points": 8822689,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:34"
+  },
+  {
+   "place": 27,
+   "tag": "CITDL",
+   "name": "Ц И Т А Д Е Л Ь",
+   "fame_points": 8547852,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 2,
+    "9": 1,
+    "4": 1
+   },
+   "battles_seen": 4,
+   "last_battle_msk": "28.11 18:45"
+  },
+  {
+   "place": 42,
+   "tag": "QU_EN",
+   "name": "QUЕЕN",
+   "fame_points": 6954911,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:03"
+  },
+  {
+   "place": 66,
+   "tag": "MID",
+   "name": "Министерство Иностранных Дел",
+   "fame_points": 5405181,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:55"
+  },
+  {
+   "place": 74,
+   "tag": "AMCT",
+   "name": "АМСТЕРДАМ",
+   "fame_points": 4989239,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:28"
+  },
+  {
+   "place": 76,
+   "tag": "CUP",
+   "name": "Cruelty Upon Prey",
+   "fame_points": 4815110,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 1,
+    "4": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:38"
+  },
+  {
+   "place": 121,
+   "tag": "0_H_0",
+   "name": "То самое место для ФАРМА",
+   "fame_points": 3763820,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:42"
+  },
+  {
+   "place": 122,
+   "tag": "0NEDV",
+   "name": "ONE_DV (Первые на Дальнем Востоке)",
+   "fame_points": 3757079,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:25"
+  },
+  {
+   "place": 126,
+   "tag": "YGDRA",
+   "name": "Yggdrasill",
+   "fame_points": 3685768,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 1,
+    "4": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 18:50"
+  },
+  {
+   "place": 128,
+   "tag": "HARLI",
+   "name": "HARLI",
+   "fame_points": 3668149,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 2,
+    "4": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 18:11"
+  },
+  {
+   "place": 256,
+   "tag": "4S-B",
+   "name": "The Chess Bravo",
+   "fame_points": 2319646,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:56"
+  },
+  {
+   "place": null,
+   "tag": "DV-41",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 19:00"
+  },
+  {
+   "place": null,
+   "tag": "VD-DV",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "3": 2,
+    "4": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 18:55"
+  },
+  {
+   "place": null,
+   "tag": "SBR-R",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:38"
+  },
+  {
+   "place": null,
+   "tag": "-RPB_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:38"
+  },
+  {
+   "place": null,
+   "tag": "EDP",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:33"
+  },
+  {
+   "place": null,
+   "tag": "HDOG",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:14"
+  },
+  {
+   "place": null,
+   "tag": "M_C_W",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#4 17:00-19:00",
+   "inferred_windows": {
+    "4": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 18:01"
+  },
+  {
+   "place": 61,
+   "tag": "SHKTR",
+   "name": "*FC SHAKTAR DONETSK*",
+   "fame_points": 5669727,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#5 18:00-20:00",
+   "inferred_windows": {
+    "9": 1,
+    "4": 1,
+    "5": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 19:02"
+  },
+  {
+   "place": null,
+   "tag": "CYS25",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#5 18:00-20:00",
+   "inferred_windows": {
+    "5": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 19:01"
+  },
+  {
+   "place": 7,
+   "tag": "LAP",
+   "name": "♔ Leadership And Power Crazy♔",
+   "fame_points": 29552293,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "9": 2,
+    "8": 1
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 22:09"
+  },
+  {
+   "place": 38,
+   "tag": "URFO_",
+   "name": "Ural Chameleons",
+   "fame_points": 7178862,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:58"
+  },
+  {
+   "place": 94,
+   "tag": "AGEMA",
+   "name": "⚔️🏹ⒶⒼⒺⓂⒶ🏹⚔️",
+   "fame_points": 4341709,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:40"
+  },
+  {
+   "place": 98,
+   "tag": "VOITE",
+   "name": "Victory Only Is The End",
+   "fame_points": 4267697,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:02"
+  },
+  {
+   "place": 117,
+   "tag": "BMUPE",
+   "name": "В мире животныx",
+   "fame_points": 3853585,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:14"
+  },
+  {
+   "place": 133,
+   "tag": "QRAGE",
+   "name": "PERSONAL COURAGEUX",
+   "fame_points": 3547758,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "9": 1,
+    "8": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 22:31"
+  },
+  {
+   "place": 140,
+   "tag": "CWOLK",
+   "name": "Cyber-Wolf",
+   "fame_points": 3496075,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:25"
+  },
+  {
+   "place": 153,
+   "tag": "KUKLA",
+   "name": "Кукла - A ШО?",
+   "fame_points": 3242100,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:51"
+  },
+  {
+   "place": 199,
+   "tag": "-WII",
+   "name": "Who Is It ?",
+   "fame_points": 2685695,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "9": 1,
+    "8": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 22:29"
+  },
+  {
+   "place": 206,
+   "tag": "FORZE",
+   "name": "Интербригада \"FORZE\"",
+   "fame_points": 2600828,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "9": 1,
+    "8": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 22:14"
+  },
+  {
+   "place": 292,
+   "tag": "EXAY",
+   "name": "Мы - те, с кем по пути!",
+   "fame_points": 2134218,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:42"
+  },
+  {
+   "place": 298,
+   "tag": "AHUME",
+   "name": "ЧЕ ПАЦАНЫ АНИМЕ?",
+   "fame_points": 2105420,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 22:35"
+  },
+  {
+   "place": 299,
+   "tag": "V-E-X",
+   "name": "Operation VEX",
+   "fame_points": 2102488,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:57"
+  },
+  {
+   "place": null,
+   "tag": "AD-TM",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:59"
+  },
+  {
+   "place": null,
+   "tag": "SHERH",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:56"
+  },
+  {
+   "place": null,
+   "tag": "DE_KS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:54"
+  },
+  {
+   "place": null,
+   "tag": "SILND",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:52"
+  },
+  {
+   "place": null,
+   "tag": "_MONT",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:50"
+  },
+  {
+   "place": null,
+   "tag": "SPQ-R",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:50"
+  },
+  {
+   "place": null,
+   "tag": "DROFA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:46"
+  },
+  {
+   "place": null,
+   "tag": "ALLS_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:38"
+  },
+  {
+   "place": null,
+   "tag": "XA4TM",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:38"
+  },
+  {
+   "place": null,
+   "tag": "_FSB_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:34"
+  },
+  {
+   "place": null,
+   "tag": "PANDX",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:27"
+  },
+  {
+   "place": null,
+   "tag": "33-01",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:24"
+  },
+  {
+   "place": null,
+   "tag": "SAPF",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:18"
+  },
+  {
+   "place": null,
+   "tag": "R-N-D",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:17"
+  },
+  {
+   "place": null,
+   "tag": "OB1OM",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#8 21:00-23:00",
+   "inferred_windows": {
+    "8": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 22:09"
+  },
+  {
+   "place": 5,
+   "tag": "ICM",
+   "name": "Инновационный центр металлообработки",
+   "fame_points": 43658844,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 8
+   },
+   "battles_seen": 8,
+   "last_battle_msk": "28.11 02:53"
+  },
+  {
+   "place": 10,
+   "tag": "TPOK",
+   "name": "Лови тапок",
+   "fame_points": 18945832,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "28.11 02:06"
+  },
+  {
+   "place": 11,
+   "tag": "IN-TY",
+   "name": "INFINlTY",
+   "fame_points": 18285605,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:35"
+  },
+  {
+   "place": 12,
+   "tag": "HYBRD",
+   "name": "Гибрид «Дайлет»",
+   "fame_points": 18134660,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 4
+   },
+   "battles_seen": 4,
+   "last_battle_msk": "25.11 23:39"
+  },
+  {
+   "place": 14,
+   "tag": "TAGE",
+   "name": "Tough Age",
+   "fame_points": 16918160,
+   "own": true,
+   "prime_today": "#1 14:00-16:00",
+   "prime_requested": "#9 22:00-00:00",
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 15,
+   "tag": "QRNGE",
+   "name": "cringe",
+   "fame_points": 16112980,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 02:27"
+  },
+  {
+   "place": 20,
+   "tag": "VEXY",
+   "name": "The VEXY",
+   "fame_points": 11531319,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 01:44"
+  },
+  {
+   "place": 21,
+   "tag": "IVIP",
+   "name": "Very Important Personn",
+   "fame_points": 10859237,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:11"
+  },
+  {
+   "place": 22,
+   "tag": "SWAPS",
+   "name": "Сообщество Коллекционеров WoT",
+   "fame_points": 9353059,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 4,
+    "8": 1
+   },
+   "battles_seen": 5,
+   "last_battle_msk": "28.11 02:48"
+  },
+  {
+   "place": 26,
+   "tag": "ARGST",
+   "name": "ARGST Hooligan's",
+   "fame_points": 8594439,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 00:57"
+  },
+  {
+   "place": 28,
+   "tag": "AVEXY",
+   "name": "The Academy VEXY",
+   "fame_points": 8431914,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "28.11 01:44"
+  },
+  {
+   "place": 29,
+   "tag": "TRONS",
+   "name": "🔥Fire & Blood 🔥",
+   "fame_points": 8378852,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 00:53"
+  },
+  {
+   "place": 31,
+   "tag": "ROIEX",
+   "name": "Time is money",
+   "fame_points": 7853989,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 02:42"
+  },
+  {
+   "place": 32,
+   "tag": "ALPS-",
+   "name": "The ALPS-",
+   "fame_points": 7824315,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:21"
+  },
+  {
+   "place": 33,
+   "tag": "ROFLE",
+   "name": "Rofls team",
+   "fame_points": 7479731,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:07"
+  },
+  {
+   "place": 34,
+   "tag": "ALFA-",
+   "name": "Team-",
+   "fame_points": 7476463,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 4
+   },
+   "battles_seen": 4,
+   "last_battle_msk": "25.11 23:55"
+  },
+  {
+   "place": 41,
+   "tag": "USKRA",
+   "name": "UCKPA",
+   "fame_points": 6996837,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:05"
+  },
+  {
+   "place": 43,
+   "tag": "BARNU",
+   "name": "MISHKA💓",
+   "fame_points": 6883862,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:26"
+  },
+  {
+   "place": 44,
+   "tag": "FULH",
+   "name": "𝐅𝐔𝐋𝐋-𝐇𝐎𝐔𝐒𝐄",
+   "fame_points": 6798191,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 00:57"
+  },
+  {
+   "place": 47,
+   "tag": "INK0",
+   "name": "We're here iNkoGnito",
+   "fame_points": 6617002,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:28"
+  },
+  {
+   "place": 48,
+   "tag": "BOIHG",
+   "name": "THE BOEING AND COMPANY",
+   "fame_points": 6436561,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:51"
+  },
+  {
+   "place": 49,
+   "tag": "VAYB",
+   "name": "The Dark Horse™",
+   "fame_points": 6379043,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:42"
+  },
+  {
+   "place": 56,
+   "tag": "BH8",
+   "name": "No Timing & u3u4u Team",
+   "fame_points": 5866317,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "24.11 23:23"
+  },
+  {
+   "place": 59,
+   "tag": "NAUKA",
+   "name": "The Science",
+   "fame_points": 5756170,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "28.11 02:48"
+  },
+  {
+   "place": 60,
+   "tag": "VU-DU",
+   "name": "MALEDICTUS CATS",
+   "fame_points": 5679456,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:41"
+  },
+  {
+   "place": 62,
+   "tag": "I278I",
+   "name": "Стаб, Т3 турбина, Т3 закалка",
+   "fame_points": 5596477,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 02:36"
+  },
+  {
+   "place": 63,
+   "tag": "KEEP1",
+   "name": "Keep one's word - Держим свое слово",
+   "fame_points": 5592393,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 01:57"
+  },
+  {
+   "place": 64,
+   "tag": "7DV",
+   "name": "Deadly Vipers.",
+   "fame_points": 5451642,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "28.11 02:57"
+  },
+  {
+   "place": 68,
+   "tag": "_RBC_",
+   "name": "Russian Bear Choppers_",
+   "fame_points": 5122361,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 02:05"
+  },
+  {
+   "place": 69,
+   "tag": "JUSHI",
+   "name": "JUSHI Corporation",
+   "fame_points": 5097168,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:29"
+  },
+  {
+   "place": 71,
+   "tag": "A-BOY",
+   "name": "AGGRESSIVE BOYS",
+   "fame_points": 5038438,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:24"
+  },
+  {
+   "place": 75,
+   "tag": "ACES",
+   "name": "Aces",
+   "fame_points": 4937129,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:37"
+  },
+  {
+   "place": 79,
+   "tag": "KAHAT",
+   "name": "Объединение -КАНАТ- !!",
+   "fame_points": 4724292,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 03:05"
+  },
+  {
+   "place": 80,
+   "tag": "LOMOT",
+   "name": "iLame`s Community",
+   "fame_points": 4639302,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:38"
+  },
+  {
+   "place": 82,
+   "tag": "PLOF",
+   "name": "PLOF",
+   "fame_points": 4607697,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:49"
+  },
+  {
+   "place": 84,
+   "tag": "MERCY",
+   "name": "Nо mеrcу",
+   "fame_points": 4508986,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:59"
+  },
+  {
+   "place": 86,
+   "tag": "9II",
+   "name": "//////",
+   "fame_points": 4491115,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:54"
+  },
+  {
+   "place": 87,
+   "tag": "-DIS",
+   "name": "DISBAND official",
+   "fame_points": 4485521,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 02:55"
+  },
+  {
+   "place": 95,
+   "tag": "SYMP",
+   "name": "Symphony of Death",
+   "fame_points": 4297697,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:04"
+  },
+  {
+   "place": 99,
+   "tag": "ABC",
+   "name": "The Absolute",
+   "fame_points": 4265006,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "28.11 02:22"
+  },
+  {
+   "place": 103,
+   "tag": "KNOKS",
+   "name": "knoks",
+   "fame_points": 4221726,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 00:19"
+  },
+  {
+   "place": 104,
+   "tag": "7GOAT",
+   "name": "The Seven Goats.",
+   "fame_points": 4207711,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:14"
+  },
+  {
+   "place": 105,
+   "tag": "RUIN",
+   "name": "Reckless Uprising In Nightmare",
+   "fame_points": 4104883,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 03:05"
+  },
+  {
+   "place": 108,
+   "tag": "R-BOY",
+   "name": "Парни нашего времени",
+   "fame_points": 4005822,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 02:40"
+  },
+  {
+   "place": 109,
+   "tag": "R-UP",
+   "name": "Рыжий АП",
+   "fame_points": 3976504,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:14"
+  },
+  {
+   "place": 112,
+   "tag": "UNDAD",
+   "name": "Undead™",
+   "fame_points": 3904365,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:34"
+  },
+  {
+   "place": 118,
+   "tag": "NEXUM",
+   "name": "Министерство пробитий !",
+   "fame_points": 3820638,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:22"
+  },
+  {
+   "place": 120,
+   "tag": "ISEX",
+   "name": "Мы и есть причина вашей задержки",
+   "fame_points": 3768282,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:45"
+  },
+  {
+   "place": 125,
+   "tag": "ANIME",
+   "name": "SAKURA BLAZE",
+   "fame_points": 3703912,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "28.11 02:36"
+  },
+  {
+   "place": 129,
+   "tag": "P_BY",
+   "name": "Psihi_BY",
+   "fame_points": 3655380,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 00:15"
+  },
+  {
+   "place": 132,
+   "tag": "7X7BB",
+   "name": "7x7 вместе с _Brom_",
+   "fame_points": 3559439,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:49"
+  },
+  {
+   "place": 138,
+   "tag": "QWAKE",
+   "name": "\"Qwake Time\"",
+   "fame_points": 3507617,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:41"
+  },
+  {
+   "place": 139,
+   "tag": "BURNE",
+   "name": "BRIDGE BURNERS",
+   "fame_points": 3502709,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:56"
+  },
+  {
+   "place": 142,
+   "tag": "BMW",
+   "name": "BMW Clan ™",
+   "fame_points": 3474018,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:43"
+  },
+  {
+   "place": 147,
+   "tag": "ABLI",
+   "name": "ABLE HANDS - УМЕЛЫЕ РУКИ™”",
+   "fame_points": 3397583,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 4
+   },
+   "battles_seen": 4,
+   "last_battle_msk": "25.11 23:46"
+  },
+  {
+   "place": 151,
+   "tag": "T-MAN",
+   "name": "Танк-о-Мания",
+   "fame_points": 3307111,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 01:58"
+  },
+  {
+   "place": 152,
+   "tag": "-I-",
+   "name": "--Инквизиторы--",
+   "fame_points": 3279658,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 6
+   },
+   "battles_seen": 6,
+   "last_battle_msk": "25.11 23:47"
+  },
+  {
+   "place": 156,
+   "tag": "RED",
+   "name": "The RED",
+   "fame_points": 3223536,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 01:05"
+  },
+  {
+   "place": 159,
+   "tag": "KA1ZN",
+   "name": "⚜️KAIZEN⚜️",
+   "fame_points": 3199552,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:10"
+  },
+  {
+   "place": 161,
+   "tag": "WAKE",
+   "name": "WAKE UP!",
+   "fame_points": 3180495,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:33"
+  },
+  {
+   "place": 162,
+   "tag": "JEFRY",
+   "name": "Островок Удовольствия",
+   "fame_points": 3178758,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "8": 1,
+    "9": 1
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:11"
+  },
+  {
+   "place": 168,
+   "tag": "BABLE",
+   "name": "^)",
+   "fame_points": 3092089,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:31"
+  },
+  {
+   "place": 169,
+   "tag": "NBPO",
+   "name": "Братья по 0ружию",
+   "fame_points": 3047688,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:48"
+  },
+  {
+   "place": 170,
+   "tag": "N_ERA",
+   "name": "Новая эра, старые традиции!",
+   "fame_points": 3042276,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:03"
+  },
+  {
+   "place": 174,
+   "tag": "L_NET",
+   "name": "Логики.net",
+   "fame_points": 2933790,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:48"
+  },
+  {
+   "place": 175,
+   "tag": "NESQ",
+   "name": "♔♔__The_Nesquik__♔♔",
+   "fame_points": 2933657,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:30"
+  },
+  {
+   "place": 176,
+   "tag": "PHEIX",
+   "name": "The Order Of The Phoenix",
+   "fame_points": 2932176,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:41"
+  },
+  {
+   "place": 177,
+   "tag": "AUJL",
+   "name": "Аульное_братство",
+   "fame_points": 2925243,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:43"
+  },
+  {
+   "place": 180,
+   "tag": "CYS",
+   "name": "C o y o t e s",
+   "fame_points": 2919017,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 4
+   },
+   "battles_seen": 4,
+   "last_battle_msk": "25.11 23:41"
+  },
+  {
+   "place": 183,
+   "tag": "FACE",
+   "name": "НЕ ТЕРЯЙ ЛИЦО BRO (ノಠ益ಠ)ノ彡┻┻",
+   "fame_points": 2854277,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:32"
+  },
+  {
+   "place": 184,
+   "tag": "36-TM",
+   "name": "TEAM БОГУЧАР 36rus",
+   "fame_points": 2852368,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:02"
+  },
+  {
+   "place": 188,
+   "tag": "RAI-D",
+   "name": "٠•●★Peace Wing★●•٠",
+   "fame_points": 2810172,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:44"
+  },
+  {
+   "place": 189,
+   "tag": "TPD0G",
+   "name": "-Top Dog-",
+   "fame_points": 2805049,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:33"
+  },
+  {
+   "place": 190,
+   "tag": "_SCB_",
+   "name": "Seven Crazy Beers",
+   "fame_points": 2776223,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 00:09"
+  },
+  {
+   "place": 192,
+   "tag": "5PP",
+   "name": "Пельменная Пафосных Пёсиков ™ Возрождение.",
+   "fame_points": 2734392,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:58"
+  },
+  {
+   "place": 193,
+   "tag": "_TDL",
+   "name": "-ＴＨＥ ＤＥＡＤ ＬＥＧＩＯＮ-",
+   "fame_points": 2732693,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:55"
+  },
+  {
+   "place": 194,
+   "tag": "PANDA",
+   "name": "🐼 PANDA 🐼",
+   "fame_points": 2725905,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:21"
+  },
+  {
+   "place": 198,
+   "tag": "KLAN_",
+   "name": "_Клан_",
+   "fame_points": 2692675,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 01:06"
+  },
+  {
+   "place": 202,
+   "tag": "REVAS",
+   "name": "Rеvival",
+   "fame_points": 2613906,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:24"
+  },
+  {
+   "place": 205,
+   "tag": "NOM",
+   "name": "No Mentality Team",
+   "fame_points": 2603385,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:03"
+  },
+  {
+   "place": 210,
+   "tag": "MS-",
+   "name": "MURK OF SATANS",
+   "fame_points": 2591886,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:45"
+  },
+  {
+   "place": 220,
+   "tag": "X667",
+   "name": "x667?",
+   "fame_points": 2511571,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:10"
+  },
+  {
+   "place": 222,
+   "tag": "MEHNK",
+   "name": "Мechanics",
+   "fame_points": 2494603,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:53"
+  },
+  {
+   "place": 223,
+   "tag": "FYLH",
+   "name": "𝐅𝐔𝐋𝐋&𝐇𝐎𝐔𝐒𝐄",
+   "fame_points": 2492902,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:24"
+  },
+  {
+   "place": 225,
+   "tag": "_SOD_",
+   "name": "Samurai of Death",
+   "fame_points": 2488362,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:34"
+  },
+  {
+   "place": 227,
+   "tag": "DAMON",
+   "name": "Nomad's dark side",
+   "fame_points": 2476160,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:39"
+  },
+  {
+   "place": 234,
+   "tag": "KPONS",
+   "name": "KOPOHA™ \"Только избранные могут носить КОРОНУ\"",
+   "fame_points": 2445586,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:34"
+  },
+  {
+   "place": 235,
+   "tag": "ALLIN",
+   "name": "All in or Nothing",
+   "fame_points": 2442052,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:43"
+  },
+  {
+   "place": 236,
+   "tag": "LST_S",
+   "name": "0fficial Supertest Community",
+   "fame_points": 2441894,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:23"
+  },
+  {
+   "place": 239,
+   "tag": "_E_L_",
+   "name": "Emerald legion",
+   "fame_points": 2436313,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 01:40"
+  },
+  {
+   "place": 244,
+   "tag": "LOGIX",
+   "name": "Logical paradox",
+   "fame_points": 2397103,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 00:55"
+  },
+  {
+   "place": 251,
+   "tag": "BMBAS",
+   "name": "Bumbas",
+   "fame_points": 2334258,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 01:31"
+  },
+  {
+   "place": 253,
+   "tag": "LT_FM",
+   "name": "LOOT.Farm",
+   "fame_points": 2326228,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:08"
+  },
+  {
+   "place": 258,
+   "tag": "12500",
+   "name": "12500",
+   "fame_points": 2317610,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:21"
+  },
+  {
+   "place": 262,
+   "tag": "MYSI",
+   "name": "Муси-Пуси миленький мой",
+   "fame_points": 2307921,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:48"
+  },
+  {
+   "place": 267,
+   "tag": "CHO",
+   "name": "Чо, чо чо чо?",
+   "fame_points": 2271544,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:02"
+  },
+  {
+   "place": 281,
+   "tag": "FL_SH",
+   "name": "R0YAL FLUSH",
+   "fame_points": 2196007,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:42"
+  },
+  {
+   "place": 282,
+   "tag": "2KL0X",
+   "name": "2K_BeZdary",
+   "fame_points": 2195977,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:20"
+  },
+  {
+   "place": 293,
+   "tag": "R0MA",
+   "name": "ROMAN LEGION",
+   "fame_points": 2128037,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 00:45"
+  },
+  {
+   "place": null,
+   "tag": "TALNT",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 03:08"
+  },
+  {
+   "place": null,
+   "tag": "VYPR",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:50"
+  },
+  {
+   "place": null,
+   "tag": "1X5",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:45"
+  },
+  {
+   "place": null,
+   "tag": "PENZA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 02:02"
+  },
+  {
+   "place": null,
+   "tag": "DI_DI",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:58"
+  },
+  {
+   "place": null,
+   "tag": "KIMI",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "28.11 01:53"
+  },
+  {
+   "place": null,
+   "tag": "ETRON",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:50"
+  },
+  {
+   "place": null,
+   "tag": "APEKS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:29"
+  },
+  {
+   "place": null,
+   "tag": "APEX0",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "28.11 01:05"
+  },
+  {
+   "place": null,
+   "tag": "LIBRO",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "26.11 00:02"
+  },
+  {
+   "place": null,
+   "tag": "CO-SA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "26.11 00:00"
+  },
+  {
+   "place": null,
+   "tag": "FAILS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:59"
+  },
+  {
+   "place": null,
+   "tag": "CLUBA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:58"
+  },
+  {
+   "place": null,
+   "tag": "VNX",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:54"
+  },
+  {
+   "place": null,
+   "tag": "PKORM",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:51"
+  },
+  {
+   "place": null,
+   "tag": "OPAC2",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:43"
+  },
+  {
+   "place": null,
+   "tag": "YAQZA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:37"
+  },
+  {
+   "place": null,
+   "tag": "_RED-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:33"
+  },
+  {
+   "place": null,
+   "tag": "OHU",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:32"
+  },
+  {
+   "place": null,
+   "tag": "-777-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 23:21"
+  },
+  {
+   "place": null,
+   "tag": "DREYF",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:17"
+  },
+  {
+   "place": null,
+   "tag": "N3GP",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:15"
+  },
+  {
+   "place": null,
+   "tag": "N0_1",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 23:09"
+  },
+  {
+   "place": null,
+   "tag": "KAC_M",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:08"
+  },
+  {
+   "place": null,
+   "tag": "FESRS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:02"
+  },
+  {
+   "place": null,
+   "tag": "NAREZ",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 23:01"
+  },
+  {
+   "place": null,
+   "tag": "NERRO",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "25.11 01:06"
+  },
+  {
+   "place": null,
+   "tag": "CBOIJ",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 01:03"
+  },
+  {
+   "place": null,
+   "tag": "-JAXA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:57"
+  },
+  {
+   "place": null,
+   "tag": "-URF0",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:52"
+  },
+  {
+   "place": null,
+   "tag": "SYNER",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:51"
+  },
+  {
+   "place": null,
+   "tag": "VI_KO",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:41"
+  },
+  {
+   "place": null,
+   "tag": "S_KY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:25"
+  },
+  {
+   "place": null,
+   "tag": "B-HAZ",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "25.11 00:10"
+  },
+  {
+   "place": null,
+   "tag": "-V0R",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "25.11 00:07"
+  },
+  {
+   "place": null,
+   "tag": "4EKHU",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:58"
+  },
+  {
+   "place": null,
+   "tag": "LGTCH",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:57"
+  },
+  {
+   "place": null,
+   "tag": "-HEL",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:57"
+  },
+  {
+   "place": null,
+   "tag": "_AKBR",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:53"
+  },
+  {
+   "place": null,
+   "tag": "A1WIN",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:52"
+  },
+  {
+   "place": null,
+   "tag": "7DARK",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:48"
+  },
+  {
+   "place": null,
+   "tag": "IEVGI",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "24.11 23:46"
+  },
+  {
+   "place": null,
+   "tag": "L-VBR",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:46"
+  },
+  {
+   "place": null,
+   "tag": "VIPZ",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:46"
+  },
+  {
+   "place": null,
+   "tag": "VEE",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 23:46"
+  },
+  {
+   "place": null,
+   "tag": "FINCH",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:40"
+  },
+  {
+   "place": null,
+   "tag": "OVTSY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:37"
+  },
+  {
+   "place": null,
+   "tag": "COMED",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:28"
+  },
+  {
+   "place": null,
+   "tag": "UZ-KS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:24"
+  },
+  {
+   "place": null,
+   "tag": "-PP-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:22"
+  },
+  {
+   "place": null,
+   "tag": "TITTY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:22"
+  },
+  {
+   "place": null,
+   "tag": "MADS9",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:20"
+  },
+  {
+   "place": null,
+   "tag": "HEAX",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:14"
+  },
+  {
+   "place": null,
+   "tag": "ENEMY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:12"
+  },
+  {
+   "place": null,
+   "tag": "BDSHH",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 3
+   },
+   "battles_seen": 3,
+   "last_battle_msk": "24.11 23:12"
+  },
+  {
+   "place": null,
+   "tag": "T774",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 23:06"
+  },
+  {
+   "place": null,
+   "tag": "AIRS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 01:03"
+  },
+  {
+   "place": null,
+   "tag": "MNL1T",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 01:02"
+  },
+  {
+   "place": null,
+   "tag": "MAX_T",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:59"
+  },
+  {
+   "place": null,
+   "tag": "SGYXA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:58"
+  },
+  {
+   "place": null,
+   "tag": "BEBS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:56"
+  },
+  {
+   "place": null,
+   "tag": "FIJIS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 2
+   },
+   "battles_seen": 2,
+   "last_battle_msk": "24.11 00:50"
+  },
+  {
+   "place": null,
+   "tag": "ONSHT",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:39"
+  },
+  {
+   "place": null,
+   "tag": "TALIS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:35"
+  },
+  {
+   "place": null,
+   "tag": "R-VDV",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:35"
+  },
+  {
+   "place": null,
+   "tag": "B-S-O",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:33"
+  },
+  {
+   "place": null,
+   "tag": "XPYC",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:29"
+  },
+  {
+   "place": null,
+   "tag": "V_KIN",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:27"
+  },
+  {
+   "place": null,
+   "tag": "UFA",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:27"
+  },
+  {
+   "place": null,
+   "tag": "MAP",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:23"
+  },
+  {
+   "place": null,
+   "tag": "A-HE",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:22"
+  },
+  {
+   "place": null,
+   "tag": "S_-_M",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:20"
+  },
+  {
+   "place": null,
+   "tag": "KRATS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:17"
+  },
+  {
+   "place": null,
+   "tag": "IEXXI",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:15"
+  },
+  {
+   "place": null,
+   "tag": "ELIZE",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "24.11 00:10"
+  },
+  {
+   "place": null,
+   "tag": "CLUBI",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:54"
+  },
+  {
+   "place": null,
+   "tag": "5BUKV",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:52"
+  },
+  {
+   "place": null,
+   "tag": "KMSDV",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:48"
+  },
+  {
+   "place": null,
+   "tag": "KE_EP",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:48"
+  },
+  {
+   "place": null,
+   "tag": "AKA-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:47"
+  },
+  {
+   "place": null,
+   "tag": "FRAK",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:47"
+  },
+  {
+   "place": null,
+   "tag": "_KZR_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:45"
+  },
+  {
+   "place": null,
+   "tag": "-OBG-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:43"
+  },
+  {
+   "place": null,
+   "tag": "TAC",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:40"
+  },
+  {
+   "place": null,
+   "tag": "MVIBE",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:35"
+  },
+  {
+   "place": null,
+   "tag": "OSA43",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:35"
+  },
+  {
+   "place": null,
+   "tag": "CEPA-",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:32"
+  },
+  {
+   "place": null,
+   "tag": "MELD",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:31"
+  },
+  {
+   "place": null,
+   "tag": "L_E_V",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:27"
+  },
+  {
+   "place": null,
+   "tag": "_CHIP",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:26"
+  },
+  {
+   "place": null,
+   "tag": "MET4L",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:23"
+  },
+  {
+   "place": null,
+   "tag": "PAT2",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:22"
+  },
+  {
+   "place": null,
+   "tag": "I-NK",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:22"
+  },
+  {
+   "place": null,
+   "tag": "S_E_E",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:18"
+  },
+  {
+   "place": null,
+   "tag": "KROKS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:17"
+  },
+  {
+   "place": null,
+   "tag": "EERRR",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:17"
+  },
+  {
+   "place": null,
+   "tag": "P_XEL",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:16"
+  },
+  {
+   "place": null,
+   "tag": "EQUIX",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:16"
+  },
+  {
+   "place": null,
+   "tag": "WGVOR",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:13"
+  },
+  {
+   "place": null,
+   "tag": "TL-N",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:12"
+  },
+  {
+   "place": null,
+   "tag": "TH_DS",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:11"
+  },
+  {
+   "place": null,
+   "tag": "JELY",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:10"
+  },
+  {
+   "place": null,
+   "tag": "CGAZ",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:07"
+  },
+  {
+   "place": null,
+   "tag": "SVSB",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:06"
+  },
+  {
+   "place": null,
+   "tag": "NVL_",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:05"
+  },
+  {
+   "place": null,
+   "tag": "-ZONE",
+   "name": "",
+   "fame_points": null,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": "#9 22:00-00:00",
+   "inferred_windows": {
+    "9": 1
+   },
+   "battles_seen": 1,
+   "last_battle_msk": "23.11 23:03"
+  },
+  {
+   "place": 2,
+   "tag": "CYS-L",
+   "name": "COYOTES LEGACY",
+   "fame_points": 85711851,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 3,
+   "tag": "KZS42",
+   "name": "Kuzbass Legacy",
+   "fame_points": 58563704,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 4,
+   "tag": "NIRKS",
+   "name": "Day of the Hawk",
+   "fame_points": 44621034,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 8,
+   "tag": "-V0R-",
+   "name": "Vorobey Team",
+   "fame_points": 21179951,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 13,
+   "tag": "QUEEN",
+   "name": "⚜ QUEEN ⚜",
+   "fame_points": 17282269,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 16,
+   "tag": "2PEPE",
+   "name": "PEPE CHIILL",
+   "fame_points": 15352537,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 17,
+   "tag": "CHESS",
+   "name": "The Chess",
+   "fame_points": 14512293,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 18,
+   "tag": "CYBRX",
+   "name": "Cyber Х Community",
+   "fame_points": 13682452,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 19,
+   "tag": "R_O_N",
+   "name": "Roar of Nature",
+   "fame_points": 12688127,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 30,
+   "tag": "TOUR",
+   "name": "TOUR OF EUROPE",
+   "fame_points": 7880913,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 35,
+   "tag": "ETEON",
+   "name": "ETEON a clandestine organization and tech cult led by a mysterious",
+   "fame_points": 7427432,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 36,
+   "tag": "MRCDS",
+   "name": "Mercedes.",
+   "fame_points": 7199683,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 37,
+   "tag": "V3CT",
+   "name": "Brothers of Victory",
+   "fame_points": 7199547,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 39,
+   "tag": "61BTR",
+   "name": "_Bataysk_rnd_",
+   "fame_points": 7152825,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 40,
+   "tag": "-PHX-",
+   "name": "Risen Phoenix",
+   "fame_points": 7008865,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 45,
+   "tag": "_DTL_",
+   "name": "ООО «ДАТрансЛогистик»",
+   "fame_points": 6737505,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 46,
+   "tag": "FLBD",
+   "name": "Feelsbadman",
+   "fame_points": 6676816,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 50,
+   "tag": "QNIX",
+   "name": "EVIL QNIX™",
+   "fame_points": 6215115,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 51,
+   "tag": "BALNS",
+   "name": "BAL/A\\NCE",
+   "fame_points": 6106305,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 52,
+   "tag": "KASKI",
+   "name": "Рабочие каски,нагибаем без смазки.",
+   "fame_points": 6085621,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 53,
+   "tag": "-PONT",
+   "name": "BEZ-PONTOV",
+   "fame_points": 5957260,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 55,
+   "tag": "EUROZ",
+   "name": "Работаем",
+   "fame_points": 5913294,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 57,
+   "tag": "CUM",
+   "name": "Cumin The Best",
+   "fame_points": 5771140,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 65,
+   "tag": "VECNO",
+   "name": "Защитники МИРА",
+   "fame_points": 5423133,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 67,
+   "tag": "ELENC",
+   "name": "ELENC",
+   "fame_points": 5166740,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 70,
+   "tag": "J1MMI",
+   "name": "Охота на оленей",
+   "fame_points": 5089335,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 72,
+   "tag": "SARB",
+   "name": "ОБП «Багратион»",
+   "fame_points": 5025994,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 73,
+   "tag": "DNST",
+   "name": "DYNASTY TEAM",
+   "fame_points": 4995767,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 77,
+   "tag": "RIVLS",
+   "name": "TEAM RIVALS",
+   "fame_points": 4814059,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 78,
+   "tag": "E_B_R",
+   "name": "📢 TEAM 📢",
+   "fame_points": 4725521,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 81,
+   "tag": "7-ZIP",
+   "name": "Unpacking protection",
+   "fame_points": 4634629,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 83,
+   "tag": "KZBSS",
+   "name": "The_Kuzbass",
+   "fame_points": 4540439,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 85,
+   "tag": "AHLAK",
+   "name": "O4REDHOI_AHLAK",
+   "fame_points": 4504601,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 88,
+   "tag": "IGAS",
+   "name": "Себе - честь, Родине - слава!",
+   "fame_points": 4443561,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 89,
+   "tag": "YKT",
+   "name": "Republic of Sakha ( Yakutia )",
+   "fame_points": 4417161,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 90,
+   "tag": "GA_SY",
+   "name": "★Gaming_Syndicate★",
+   "fame_points": 4388454,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 92,
+   "tag": "RMOVE",
+   "name": "REMOVE",
+   "fame_points": 4369296,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 93,
+   "tag": "DCREW",
+   "name": "Deviant Crew",
+   "fame_points": 4345166,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 96,
+   "tag": "000",
+   "name": "جوقة الكنيسة",
+   "fame_points": 4279318,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 97,
+   "tag": "BBOB",
+   "name": "Бешеные бобры",
+   "fame_points": 4271699,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 100,
+   "tag": "AF-RO",
+   "name": "AFRIKA",
+   "fame_points": 4250262,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 101,
+   "tag": "ASUPA",
+   "name": "Martial God Asura",
+   "fame_points": 4242340,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 102,
+   "tag": "TOPRF",
+   "name": "Рoссийская Федерация",
+   "fame_points": 4225572,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 106,
+   "tag": "FWLS",
+   "name": "1234564",
+   "fame_points": 4089309,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 107,
+   "tag": "613",
+   "name": "613",
+   "fame_points": 4034651,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 110,
+   "tag": "E-R-A",
+   "name": "ㅤㅤㅤㅤ",
+   "fame_points": 3947929,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 111,
+   "tag": "_LUX",
+   "name": "Lux Legasy",
+   "fame_points": 3912800,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 113,
+   "tag": "666",
+   "name": "Triple siх",
+   "fame_points": 3887215,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 114,
+   "tag": "NIGAR",
+   "name": "The nightmare",
+   "fame_points": 3877755,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 115,
+   "tag": "PETI",
+   "name": "Петушок с семьей",
+   "fame_points": 3876411,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 116,
+   "tag": "QU_WE",
+   "name": "quick wedge",
+   "fame_points": 3875725,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 119,
+   "tag": "B0MG1",
+   "name": "BOMGI",
+   "fame_points": 3792568,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 123,
+   "tag": "7H-",
+   "name": "SeVenS HeaVenS",
+   "fame_points": 3750357,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 124,
+   "tag": "HOTOY",
+   "name": "ХОТОЙДОР",
+   "fame_points": 3719197,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 127,
+   "tag": "FXSE",
+   "name": "Break your Head",
+   "fame_points": 3678127,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 130,
+   "tag": "VALHL",
+   "name": "ValhaIla",
+   "fame_points": 3583803,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 131,
+   "tag": "CR_PA",
+   "name": "Crazy Panda",
+   "fame_points": 3580257,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 134,
+   "tag": "SARKO",
+   "name": "Votre défaite est inévitable",
+   "fame_points": 3545614,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 135,
+   "tag": "TYMCY",
+   "name": "Сахалар бары биир буолуох! улуу улуустары хомуйан ураанхайы тэнитиэх!!",
+   "fame_points": 3539357,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 136,
+   "tag": "SIX",
+   "name": "⛧ SIX SIX SIX ⛧",
+   "fame_points": 3509541,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 137,
+   "tag": "IENDI",
+   "name": "The End...",
+   "fame_points": 3508792,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 141,
+   "tag": "S-__B",
+   "name": "Стальное__}{__братство",
+   "fame_points": 3495070,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 143,
+   "tag": "IPGSI",
+   "name": "Panda Gaming Sports",
+   "fame_points": 3465809,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 144,
+   "tag": "QUEIN",
+   "name": "⚜ QUEIN ⚜",
+   "fame_points": 3450027,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 145,
+   "tag": "SWAL",
+   "name": "Сообщество Взрослых Адекватных Людей",
+   "fame_points": 3404782,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 146,
+   "tag": "PINKI",
+   "name": "Розовый аул",
+   "fame_points": 3403520,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 148,
+   "tag": "UNBE-",
+   "name": "Unsports Behavior",
+   "fame_points": 3381345,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 149,
+   "tag": "SYNEX",
+   "name": "SYNEX",
+   "fame_points": 3346894,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 150,
+   "tag": "_VR_",
+   "name": "Вооружены и Опасны",
+   "fame_points": 3310138,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 154,
+   "tag": "FPS",
+   "name": "Low FPS, High Skill",
+   "fame_points": 3234404,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 155,
+   "tag": "4SIDE",
+   "name": "FOUR SIDE GAMING....",
+   "fame_points": 3230093,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 157,
+   "tag": "VP",
+   "name": "Victoria Perrumpo",
+   "fame_points": 3212550,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 158,
+   "tag": "HYBRZ",
+   "name": "Гибрид Z",
+   "fame_points": 3202860,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 160,
+   "tag": "OBSES",
+   "name": "obsession motivation discipline",
+   "fame_points": 3182635,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 163,
+   "tag": "URFO",
+   "name": "Ural Lizards",
+   "fame_points": 3165634,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 164,
+   "tag": "GOLAD",
+   "name": "GOLDEN HEAD - ЗОЛОТАЯ ГОЛОВА ™",
+   "fame_points": 3149188,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 165,
+   "tag": "OTAKE",
+   "name": "Всегда в Атаке! (но это не точно)",
+   "fame_points": 3127317,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 166,
+   "tag": "V-_-N",
+   "name": "___Всё или Ничего___",
+   "fame_points": 3103726,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 171,
+   "tag": "PNWS",
+   "name": "PENNYWlSE",
+   "fame_points": 2989687,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 172,
+   "tag": "WBEES",
+   "name": "Wild Bees (Дикие Пчелы)",
+   "fame_points": 2971347,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 173,
+   "tag": "TAKYM",
+   "name": "Maid Sama!",
+   "fame_points": 2942185,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 178,
+   "tag": "YZY",
+   "name": "YEEZY TAUGHT ME 웃",
+   "fame_points": 2920339,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 179,
+   "tag": "K0VEN",
+   "name": "DARK KOVEN",
+   "fame_points": 2919526,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 181,
+   "tag": "ALF-A",
+   "name": "Group - A",
+   "fame_points": 2910086,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 182,
+   "tag": "PLACH",
+   "name": "Плачь и смотри",
+   "fame_points": 2891620,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 185,
+   "tag": "_ATR_",
+   "name": "AuTHoR",
+   "fame_points": 2842511,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 186,
+   "tag": "-LTD-",
+   "name": "Limited",
+   "fame_points": 2837394,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 187,
+   "tag": "WBY",
+   "name": "welliby team",
+   "fame_points": 2821438,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 191,
+   "tag": "PRL36",
+   "name": "Power Racing Liski",
+   "fame_points": 2755933,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 195,
+   "tag": "S1BDV",
+   "name": "Сообщество Дальневосточников и Сибиряков",
+   "fame_points": 2718517,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 196,
+   "tag": "MOZBY",
+   "name": "MOZYR SQAD Academy",
+   "fame_points": 2707779,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 197,
+   "tag": "PXCE",
+   "name": "Pacefull",
+   "fame_points": 2697319,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 200,
+   "tag": "ZG-V",
+   "name": "З.Г.В. (Западная Группа Войск)",
+   "fame_points": 2671228,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 201,
+   "tag": "C0FTC",
+   "name": "Clan of T0taI Chaos",
+   "fame_points": 2625791,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 203,
+   "tag": "APEXC",
+   "name": "Apex Corporation",
+   "fame_points": 2613015,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 204,
+   "tag": "YMNIK",
+   "name": "YMNIKI",
+   "fame_points": 2610881,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 207,
+   "tag": "ROFL",
+   "name": "ROFLим",
+   "fame_points": 2599684,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 208,
+   "tag": "FINAL",
+   "name": "Final from",
+   "fame_points": 2594689,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 209,
+   "tag": "THARD",
+   "name": "TryHard",
+   "fame_points": 2593196,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 211,
+   "tag": "GARSH",
+   "name": "Shadow's garden",
+   "fame_points": 2581770,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 212,
+   "tag": "FLEXU",
+   "name": "FLEXY",
+   "fame_points": 2578769,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 213,
+   "tag": "ANDUK",
+   "name": "AngryDucks",
+   "fame_points": 2566301,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 214,
+   "tag": "PVIBE",
+   "name": "Plus Vibe",
+   "fame_points": 2560671,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 215,
+   "tag": "FNTIK",
+   "name": "Fanatik Spartak Moscow Supporters",
+   "fame_points": 2556683,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 216,
+   "tag": "-PRID",
+   "name": "Pride™",
+   "fame_points": 2549481,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 217,
+   "tag": "FC-SM",
+   "name": "*FC SPARTAK MOSCOW*",
+   "fame_points": 2540075,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 219,
+   "tag": "WOTML",
+   "name": "Warriors Of The MotherLand - Воины Родины",
+   "fame_points": 2514275,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 221,
+   "tag": "RU-RO",
+   "name": "Rostov legend",
+   "fame_points": 2495008,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 224,
+   "tag": "JAG-V",
+   "name": "Ягуар Viktory",
+   "fame_points": 2491087,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 226,
+   "tag": "VINNE",
+   "name": "Victory now or never!",
+   "fame_points": 2476682,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 228,
+   "tag": "DSNEY",
+   "name": "Walt Disney Animation Studios",
+   "fame_points": 2473057,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 229,
+   "tag": "ST-YL",
+   "name": "S.W.A.G.A",
+   "fame_points": 2457751,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 230,
+   "tag": "XA4U",
+   "name": "Храбрая армия 4-го Укрепрайона!",
+   "fame_points": 2456462,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 231,
+   "tag": "EXIT-",
+   "name": "ВЫХОД СИЛОЙ",
+   "fame_points": 2453494,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 232,
+   "tag": "T__B",
+   "name": "The Bloodlusters",
+   "fame_points": 2450038,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 233,
+   "tag": "G_HOS",
+   "name": "Призраки с ЧСВ",
+   "fame_points": 2446338,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 237,
+   "tag": "SCAM-",
+   "name": "not scam",
+   "fame_points": 2437591,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 238,
+   "tag": "RDT",
+   "name": "Red Devils Tiwar",
+   "fame_points": 2436598,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 240,
+   "tag": "_SOFA",
+   "name": "Диванный cпецназ",
+   "fame_points": 2434743,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 241,
+   "tag": "WKDA",
+   "name": "wirkaufendeinauto.de",
+   "fame_points": 2431528,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 242,
+   "tag": "BOVZE",
+   "name": "BOVZE ESPORTS™",
+   "fame_points": 2430507,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 243,
+   "tag": "NEW-B",
+   "name": "NEW BALANCE",
+   "fame_points": 2414178,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 245,
+   "tag": "MILFF",
+   "name": "Militairy Life",
+   "fame_points": 2395806,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 246,
+   "tag": "CHECK",
+   "name": "The CHECK",
+   "fame_points": 2384532,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 247,
+   "tag": "ANT_",
+   "name": "ANT_ fire ants",
+   "fame_points": 2383141,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 248,
+   "tag": "ALTEG",
+   "name": "Altеr Ego",
+   "fame_points": 2371557,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 249,
+   "tag": "4AKKY",
+   "name": "Chucky Get Lucky",
+   "fame_points": 2369876,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 250,
+   "tag": "EXC0",
+   "name": "‘ EXCOMMUNICADO’",
+   "fame_points": 2347033,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 252,
+   "tag": "GLOW",
+   "name": "ГРУППА ЛЕНИВЫХ ОСОБО ОДАРЁННЫХ",
+   "fame_points": 2329539,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 254,
+   "tag": "10POT",
+   "name": "Десять Рот",
+   "fame_points": 2326036,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 255,
+   "tag": "OSEL",
+   "name": "В мультфильме «Шрек» у осла нет отдельного имени — его называют просто",
+   "fame_points": 2321191,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 257,
+   "tag": "0X0TH",
+   "name": "Hочные охотники",
+   "fame_points": 2318365,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 259,
+   "tag": "SP-DW",
+   "name": "Сенат Дальнего Востока",
+   "fame_points": 2316463,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 260,
+   "tag": "ARION",
+   "name": "Arion's Girdle",
+   "fame_points": 2314882,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 261,
+   "tag": "7A7",
+   "name": "Make Mir Tankov Great Again",
+   "fame_points": 2313245,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 263,
+   "tag": "BSHEE",
+   "name": "BANSHE",
+   "fame_points": 2305661,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 264,
+   "tag": "ALOE",
+   "name": "Aloe is LOvE",
+   "fame_points": 2299213,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 265,
+   "tag": "MOLOR",
+   "name": "MOLOR™",
+   "fame_points": 2293718,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 266,
+   "tag": "WIPE",
+   "name": "Friend, wipe the sweat off your face",
+   "fame_points": 2281974,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 268,
+   "tag": "SYRN",
+   "name": "SYRN x Sidney Sweeney",
+   "fame_points": 2271342,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 269,
+   "tag": "PAY",
+   "name": "Punisher Avenger Young",
+   "fame_points": 2264503,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 270,
+   "tag": "EBLUN",
+   "name": "EBLUN",
+   "fame_points": 2263518,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 271,
+   "tag": "ANGMA",
+   "name": "ANGEL_M",
+   "fame_points": 2261355,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 272,
+   "tag": "WI_CO",
+   "name": "\"WINTER IS COMING\" (ЗИМА УЖЕ БЛИЗКО)",
+   "fame_points": 2252048,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 273,
+   "tag": "DARX",
+   "name": "Devils of Darx",
+   "fame_points": 2243225,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 274,
+   "tag": "TANDT",
+   "name": "Тут и Там танкисты [T&T]",
+   "fame_points": 2238993,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 275,
+   "tag": "LPTNZ",
+   "name": "Творческое объединение LPTNZ",
+   "fame_points": 2232123,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 276,
+   "tag": "YDAP",
+   "name": "Тактический удар",
+   "fame_points": 2228837,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 277,
+   "tag": "RELEX",
+   "name": "RELEXING",
+   "fame_points": 2228440,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 278,
+   "tag": "9W",
+   "name": "9th May",
+   "fame_points": 2227969,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 279,
+   "tag": "GOBRA",
+   "name": "Golden Cobra",
+   "fame_points": 2222053,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 280,
+   "tag": "DMG-1",
+   "name": "DAMAGING_",
+   "fame_points": 2206028,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 283,
+   "tag": "HDTMS",
+   "name": "HARD TIMES CRAZY SKILL",
+   "fame_points": 2191370,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 284,
+   "tag": "AGGRY",
+   "name": "The Aggressor",
+   "fame_points": 2180518,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 285,
+   "tag": "ALEEE",
+   "name": "Для толковых",
+   "fame_points": 2179421,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 286,
+   "tag": "BG4ME",
+   "name": "The Beautiful G4ME",
+   "fame_points": 2179217,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 287,
+   "tag": "THL-",
+   "name": "The Hippopotamus Legion",
+   "fame_points": 2176578,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 288,
+   "tag": "PM_S",
+   "name": "Five Minutes Before Draining",
+   "fame_points": 2175209,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 289,
+   "tag": "ENCIE",
+   "name": "Enciende la llama en tu corazón",
+   "fame_points": 2152064,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 290,
+   "tag": "TROWS",
+   "name": "Triangle of Winners",
+   "fame_points": 2142990,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 291,
+   "tag": "R-HEL",
+   "name": "Royal Hell РБ",
+   "fame_points": 2137541,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 294,
+   "tag": "SECHA",
+   "name": "\"Чёрные Гусары\"",
+   "fame_points": 2125568,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 295,
+   "tag": "XIXIX",
+   "name": "Хард-и-Хаос",
+   "fame_points": 2110821,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 296,
+   "tag": "SCOBY",
+   "name": "SCOBY. Dominance.",
+   "fame_points": 2107444,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 297,
+   "tag": "MRCNB",
+   "name": "Мы Русские с нами Бог!",
+   "fame_points": 2106642,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  },
+  {
+   "place": 300,
+   "tag": "_NOA_",
+   "name": "NoAGame",
+   "fame_points": 2100148,
+   "own": false,
+   "prime_today": null,
+   "prime_requested": null,
+   "inferred_slot_recent": null,
+   "inferred_windows": {},
+   "battles_seen": 0,
+   "last_battle_msk": null
+  }
+ ]
+}

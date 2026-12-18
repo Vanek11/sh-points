@@ -1,0 +1,6 @@
+<root>
+    <id>skip.superboss.video</id>
+    <version>1.0.0</version>
+    <name>Skip SuperBoss Video</name>
+    <description>Пропускает видеоролик перехода к боссу Ратте в режиме «Разлом». Ролик скрывается только локально; ход боя не меняется.</description>
+</root>

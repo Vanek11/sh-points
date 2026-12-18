@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flex-config xmlns="http://www.adobe.com/2006/flex-config">
+  <compiler>
+    <accessible>false</accessible>
+    <allow-source-path-overlap>true</allow-source-path-overlap>
+    <debug>false</debug>
+    <keep-generated-actionscript>false</keep-generated-actionscript>
+    <incremental>false</incremental>
+    <omit-trace-statements>true</omit-trace-statements>
+    <optimize>true</optimize>
+    <strict>true</strict>
+    <warn-no-constructor>false</warn-no-constructor>
+
+    <external-library-path>
+      <path-element>C:/Users/ПК/Desktop/Project/Ratte/tools/flex/apache-flex-sdk-4.16.1-bin/frameworks/libs/player/32.0/playerglobal.swc</path-element>
+    </external-library-path>
+    <library-path/>
+    <source-path/>
+    <theme/>
+    <fonts>
+    </fonts>
+  </compiler>
+  <default-background-color>0x14161C</default-background-color>
+  <default-frame-rate>50</default-frame-rate>
+  <default-size>
+    <height>520</height>
+    <width>620</width>
+  </default-size>
+</flex-config>

@@ -1,0 +1,452 @@
+[23:01:38] monitor2 start
+offset=1645070
+2026-11-13 23:01:57.706: INFO: [PY_DEBUG] Mod package 'c:/games/tanki/mods/1.46.0.0/razlom.shop.counter_0.5.2.mtmod' loaded
+2026-11-13 23:01:57.706: INFO: [PY_DEBUG] Mod package 'c:/games/tanki/mods/1.46.0.0/razlom.shop.counter_0.5.2.mtmod' loaded
+2026-11-13 23:02:40.610: ERROR: Traceback (most recent call last):
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 170, in _tokenByRequester
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 170, in _tokenByRequester
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:02:46.610: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: panel server listening on http://127.0.0.1:38214/
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 170, in _tokenByRequester
+2026-11-13 23:02:46.434: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:02:46.610: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: panel server listening on http://127.0.0.1:38214/
+[23:02:50] monitor end
+2026-11-13 23:02:54.393: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: registered in modsListApi
+2026-11-13 23:02:56.396: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 170, in _tokenByRequester
+2026-11-13 23:02:56.396: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:03:03.389: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: token acquired (len=30)
+2026-11-13 23:03:03.756: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: auth status=201
+2026-11-13 23:03:03.757: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth.json
+2026-11-13 23:03:03.757: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:03:03.757: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:03:03.891: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: settings status=200
+2026-11-13 23:03:03.898: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped settings.json
+2026-11-13 23:03:03.901: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:03:03.990: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:03:03.995: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:03:03.996: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:03:03.996: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collections done: 9 products
+2026-11-13 23:03:03.996: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:03:04.056: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: balance status=200
+2026-11-13 23:03:04.056: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:03:06.423: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: auth status=201
+2026-11-13 23:03:06.423: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth.json
+2026-11-13 23:03:06.424: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:03:06.424: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:03:06.460: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: settings status=200
+2026-11-13 23:03:06.466: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped settings.json
+2026-11-13 23:03:06.470: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:03:06.556: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:03:06.560: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:03:06.560: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:03:06.560: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collections done: 9 products
+2026-11-13 23:03:06.561: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:03:06.623: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: balance status=200
+2026-11-13 23:03:06.624: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:03:08.289: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: registered in modsListApi
+2026-11-13 23:03:23.744: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: auth status=201
+2026-11-13 23:03:23.744: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth.json
+2026-11-13 23:03:23.745: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:03:23.745: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:03:23.782: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: settings status=200
+2026-11-13 23:03:23.789: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped settings.json
+2026-11-13 23:03:23.791: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:03:23.848: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:03:23.852: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:03:23.853: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:03:23.853: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collections done: 9 products
+2026-11-13 23:03:23.853: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:03:23.914: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: balance status=200
+2026-11-13 23:03:23.915: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:03:30.931: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: auth status=201
+2026-11-13 23:03:30.931: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth.json
+2026-11-13 23:03:30.932: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:03:30.932: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:03:31.187: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: settings status=200
+2026-11-13 23:03:31.194: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped settings.json
+2026-11-13 23:03:31.196: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:03:31.714: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:03:31.719: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:03:31.719: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:03:31.720: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: collections done: 9 products
+2026-11-13 23:03:31.720: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:03:31.967: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: balance status=200
+2026-11-13 23:03:31.967: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:03:32.161: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: registered in modsListApi
+2026-11-13 23:03:38.605: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: registered in modsListApi
+2026-11-13 23:04:38.830: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: panel open requested in game browser
+2026-11-13 23:04:54.037: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:04:54.237: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:04:54.538: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:04:54.570: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:04:54.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:04:54.937: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:04:55.252: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:04:55.403: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:04:55.881: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:04:55.914: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:04:56.215: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:04:56.248: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:04:56.548: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:05:08.745: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy razlom26_ing_silver10k x1 via /api/products/items/razlom26_ing_silver10k/buy
+2026-11-13 23:05:08.745: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy payload: {"prices": [{"item_type": "currency", "amount": 25.0, "code": "razlom_coin"}], "csrftoken": null, "amount": 1, "transaction_id": "b5e64151-921b-4000-9a04-c66eae9cf95d"}
+2026-11-13 23:05:08.745: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy status=1003 body=None
+2026-11-13 23:05:08.746: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:05:08.746: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: batch failed (status=1003), falling back to single purchases
+2026-11-13 23:05:08.746: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: single FAILED status=1003 body=None
+2026-11-13 23:05:08.746: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:05:09.979: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: balance status=200
+2026-11-13 23:05:09.980: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:05:26.777: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:05:26.809: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:05:27.110: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:05:27.143: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:05:27.443: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:05:27.476: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:05:27.777: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:05:27.943: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:05:28.398: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:05:28.425: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:05:28.740: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:05:28.755: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:05:29.069: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:05:45.598: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy razlom26_ing_silver10k x5 via /api/products/items/razlom26_ing_silver10k/buy
+2026-11-13 23:05:45.598: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy payload: {"prices": [{"item_type": "currency", "amount": 125.0, "code": "razlom_coin"}], "csrftoken": null, "amount": 5, "transaction_id": "3711147f-aa8c-4b56-89a7-ccd9d7ab45c4"}
+2026-11-13 23:05:45.599: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: buy status=1003 body=None
+2026-11-13 23:05:45.599: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:05:45.599: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: batch failed (status=1003), falling back to single purchases
+2026-11-13 23:05:45.599: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: single FAILED status=1003 body=None
+2026-11-13 23:05:45.600: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:05:46.798: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: single FAILED status=1003 body=None
+2026-11-13 23:05:46.798: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:05:49.631: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:05:49.664: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:05:49.966: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:05:49.997: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:05:50.299: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:05:50.331: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:05:50.636: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:05:50.815: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:05:51.230: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:05:51.247: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:05:51.558: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:05:51.591: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:05:51.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:05:58.256: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:05:58.288: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:05:58.288: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:05:58.589: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:05:58.622: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:05:58.922: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:05:58.955: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:05:59.256: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:05:59.422: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:05:59.877: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:05:59.908: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:06:00.209: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:06:00.247: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:06:00.409: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:06:00.441: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:06:00.441: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:06:00.576: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:06:00.743: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:06:00.775: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:06:01.076: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:06:01.108: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:06:01.409: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:06:01.575: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:06:02.050: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:06:02.074: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:06:02.385: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:06:02.401: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:06:02.716: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:06:05.499: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post start
+2026-11-13 23:06:05.532: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST auth_login_post -> 201
+2026-11-13 23:06:05.845: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get start
+2026-11-13 23:06:05.866: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_get -> 405
+2026-11-13 23:06:06.166: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny start
+2026-11-13 23:06:06.199: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_tiny -> 400
+2026-11-13 23:06:06.499: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array start
+2026-11-13 23:06:06.699: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST buy_post_array -> 201
+2026-11-13 23:06:07.183: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post start
+2026-11-13 23:06:07.211: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST nonexistent_post -> 400
+2026-11-13 23:06:07.511: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get start
+2026-11-13 23:06:07.544: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: TEST categories_get -> 200
+2026-11-13 23:06:07.846: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 44) RZL_SHOP: dumped test_results.json
+2026-11-13 23:15:58.420: INFO: [PY_DEBUG] Mod package 'c:/games/tanki/mods/1.46.0.0/razlom.shop.counter_0.6.0.mtmod' loaded
+2026-11-13 23:16:46.403: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 171, in _tokenByRequester
+2026-11-13 23:16:46.403: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:16:46.403: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registered
+2026-11-13 23:16:46.582: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: panel server listening on http://127.0.0.1:38214/
+2026-11-13 23:16:54.382: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: registered in modsListApi
+2026-11-13 23:16:56.386: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: token requester error: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 171, in _tokenByRequester
+2026-11-13 23:16:56.386: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: no token, retry in 10s
+2026-11-13 23:17:02.542: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:04.596: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: token acquired (len=30)
+2026-11-13 23:17:04.727: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:17:04.727: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:17:04.728: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:17:04.728: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:17:04.796: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:17:04.804: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:17:04.805: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:17:04.898: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:17:04.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:17:04.904: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:17:04.904: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:17:04.904: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:17:04.961: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:17:04.962: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:17:06.420: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:17:06.421: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:17:06.421: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:17:06.421: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:17:06.468: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:17:06.473: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:17:06.475: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:17:06.535: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:17:06.538: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:17:06.538: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:17:06.538: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:17:06.539: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:17:06.584: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:17:06.585: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:17:06.689: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:09.685: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: registered in modsListApi
+2026-11-13 23:17:11.698: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:16.375: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:16.404: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:17:16.405: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:17:16.405: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:17:16.405: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:17:16.472: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:17:16.478: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:17:16.480: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:17:16.538: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:17:16.541: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:17:16.542: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:17:16.542: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:17:16.542: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:17:16.604: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:17:16.605: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:17:16.708: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:25.682: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:25.685: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:25.686: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: registered in modsListApi
+2026-11-13 23:17:30.540: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:30.543: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:35.300: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:35.690: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:17:35.690: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:17:35.691: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:17:35.691: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:17:35.744: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:17:35.750: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:17:35.751: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:17:35.894: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:35.897: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:35.900: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:17:35.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:17:35.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:17:35.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:17:35.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:17:36.053: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:17:36.054: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:17:41.375: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:41.380: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:41.384: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:43.190: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: registered in modsListApi
+2026-11-13 23:17:46.129: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:46.133: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:46.136: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:48.164: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel opened
+2026-11-13 23:17:49.640: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:17:49.640: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:17:49.641: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:17:49.641: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:17:49.692: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:17:49.698: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:17:49.700: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:17:49.774: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:17:49.777: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:17:49.778: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:17:49.778: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:17:49.778: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:17:49.821: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:17:49.822: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:17:50.204: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel data push ok (attempt 1)
+2026-11-13 23:17:51.130: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:51.133: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:51.136: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:56.132: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:56.136: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:17:56.139: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:01.128: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:01.132: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:01.135: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:03.141: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel opened
+2026-11-13 23:18:04.139: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:18:04.140: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:18:04.140: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:18:04.141: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:18:04.190: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:18:04.195: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:18:04.197: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:18:04.274: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:18:04.279: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:18:04.279: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:18:04.279: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:18:04.279: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:18:04.322: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:18:04.322: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:18:05.166: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel data push ok (attempt 1)
+2026-11-13 23:18:06.140: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:06.143: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:06.146: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:11.151: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:11.154: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:11.157: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:12.881: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf buy: razlom26_ing_silver10k x10.0
+2026-11-13 23:18:12.897: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy razlom26_ing_silver10k x10 via /api/products/items/razlom26_ing_silver10k/buy
+2026-11-13 23:18:12.897: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy payload: {"prices": [{"item_type": "currency", "amount": 250.0, "code": "razlom_coin"}], "csrftoken": null, "amount": 10, "transaction_id": "0e0d0d90-bdcd-47a6-a2ad-35b066bc9ccd"}
+2026-11-13 23:18:12.928: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy status=500 body={"message": "Unsuccessful request to AGATERequests service", "errors": null, "error_code": "AGATE_REQUEST_ERROR", "agate_result_code": "INTERNAL_SERVER_ERROR", "retry": false}
+2026-11-13 23:18:12.929: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:18:12.929: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: batch failed (status=500), falling back to single purchases
+2026-11-13 23:18:13.095: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 1/10 OK
+2026-11-13 23:18:14.477: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 2/10 OK
+2026-11-13 23:18:15.873: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 3/10 OK
+2026-11-13 23:18:16.235: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:16.239: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:16.243: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:17.289: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 4/10 OK
+2026-11-13 23:18:18.710: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 5/10 OK
+2026-11-13 23:18:20.099: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 6/10 OK
+2026-11-13 23:18:21.237: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:21.241: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:21.244: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:21.514: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 7/10 OK
+2026-11-13 23:18:22.903: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 8/10 OK
+2026-11-13 23:18:24.309: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 9/10 OK
+2026-11-13 23:18:24.309: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 9/10 OK
+2026-11-13 23:18:25.695: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 10/10 OK
+2026-11-13 23:18:26.252: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:26.256: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:26.259: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:26.945: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:18:26.946: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:18:31.265: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf view registration failed: Traceback (most recent call last):
+  File "src\mod_razlom_shop_counter.py", line 810, in _registerSwfView
+2026-11-13 23:18:43.882: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf buy: razlom26_ing_silver10k x10.0
+2026-11-13 23:18:43.898: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy razlom26_ing_silver10k x10 via /api/products/items/razlom26_ing_silver10k/buy
+2026-11-13 23:18:43.898: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy payload: {"prices": [{"item_type": "currency", "amount": 250.0, "code": "razlom_coin"}], "csrftoken": null, "amount": 10, "transaction_id": "156837a1-569b-47aa-98d1-36093072fb53"}
+2026-11-13 23:18:43.931: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: buy status=500 body={"message": "Unsuccessful request to AGATERequests service", "errors": null, "error_code": "AGATE_REQUEST_ERROR", "agate_result_code": "INTERNAL_SERVER_ERROR", "retry": false}
+2026-11-13 23:18:43.932: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped buy_debug.json
+2026-11-13 23:18:43.932: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: batch failed (status=500), falling back to single purchases
+2026-11-13 23:18:44.098: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 1/10 OK
+2026-11-13 23:18:45.493: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 2/10 OK
+2026-11-13 23:18:46.921: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 3/10 OK
+2026-11-13 23:18:48.430: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 4/10 OK
+2026-11-13 23:18:49.817: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 5/10 OK
+2026-11-13 23:18:51.212: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 6/10 OK
+2026-11-13 23:18:52.587: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 7/10 OK
+2026-11-13 23:18:53.974: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 8/10 OK
+2026-11-13 23:18:55.394: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 9/10 OK
+2026-11-13 23:18:56.779: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: single 10/10 OK
+2026-11-13 23:18:58.031: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:18:58.031: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:19:39.399: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:19:39.400: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:19:39.401: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:19:39.401: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:19:39.468: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:19:39.475: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:19:39.477: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:19:39.567: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:19:39.570: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:19:39.571: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:19:39.571: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:19:39.571: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:19:39.633: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:19:39.634: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:20:24.570: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel opened
+2026-11-13 23:20:25.605: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:20:25.606: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:20:25.606: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:20:25.606: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:20:25.655: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:20:25.661: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:20:25.663: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:20:25.740: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:20:25.743: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:20:25.743: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +9 razlom products
+2026-11-13 23:20:25.743: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:20:25.744: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:20:25.788: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:20:25.789: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:20:26.605: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel data push ok (attempt 1)
+2026-11-13 23:24:24.844: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel opened
+2026-11-13 23:24:25.639: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: auth status=201
+2026-11-13 23:24:25.639: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth.json
+2026-11-13 23:24:25.640: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped auth_headers.json
+2026-11-13 23:24:25.640: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: cookies: XUserCountry
+2026-11-13 23:24:25.688: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: settings status=200
+2026-11-13 23:24:25.694: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped settings.json
+2026-11-13 23:24:25.696: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection 1/1: /api/products/portal_category
+2026-11-13 23:24:25.754: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category status=200
+2026-11-13 23:24:25.759: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped products_portal_category.json
+2026-11-13 23:24:25.759: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collection portal_category: +8 razlom products
+2026-11-13 23:24:25.759: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: collections done: 9 products
+2026-11-13 23:24:25.760: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: catalog ready: 9 products
+2026-11-13 23:24:25.804: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: balance status=200
+2026-11-13 23:24:25.805: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: dumped account_balance.json
+2026-11-13 23:24:26.891: NOTICE: [NOTE] (src\mod_razlom_shop_counter.py, 45) RZL_SHOP: swf panel data push ok (attempt 1)
+[23:41:39] monitor2 end

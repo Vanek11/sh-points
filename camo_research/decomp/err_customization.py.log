@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    decompile_file(sys.argv[1], sys.stdout)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ПК\AppData\Local\Programs\Python\Python313\Lib\site-packages\uncompyle6\main.py", line 219, in decompile_file
+    version, timestamp, magic_int, co, is_pypy, source_size, _ = load_module(
+                                                                 ~~~~~~~~~~~^
+        filename, code_objects
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ПК\AppData\Local\Programs\Python\Python313\Lib\site-packages\xdis\load.py", line 184, in load_module
+    raise ImportError(f"File name: '{filename}' doesn't exist")
+ImportError: File name: 'scripts_unpack/scripts/client/gui/shared/gui_items/customization.pyc' doesn't exist

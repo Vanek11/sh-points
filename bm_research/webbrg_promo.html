@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+        <title></title>
+        <script>
+        document.addEventListener('contextmenu', (e) => e.preventDefault());
+    </script>
+
+        
+            
+            <style>
+                html, body {
+                    overflow: hidden;
+                }
+            </style>
+        
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+    <link rel="stylesheet" href="//webbrg-ru-cdn.lesta.ru/static/3.11.0_8452abc280b7ce2a48bb020c5a06270ed4b6bc15/webbrg_static/promocontent/main.css" media="screen" />
+
+        
+
+        
+        <script>
+        window.promocontentSettings = {
+            WGNI_AUTH_URL: 'https://lesta.ru/id/signin/token/',
+            IS_CN: false
+        };
+    </script>
+
+        
+            <script src="//webbrg-ru-cdn.lesta.ru/static/3.11.0_8452abc280b7ce2a48bb020c5a06270ed4b6bc15//webbridge/i18n/ru.js"></script>
+        
+    </head>
+
+    <body  class="realm-RUBY">
+        <script type="text/x-template" id="widget-spoiler-template">
+    <div class="spoiler">
+        <div class="spoiler_link" :class="{'spoiler_link__opened': isSpoilerOpened}" @click="toggleSpoiler" v-sound-hover v-sound-click="'play_01'">
+            <span v-if="!isSpoilerOpened" v-html="collapsedTitle"></span>
+            <span v-if="isSpoilerOpened || sameTitle" v-html="expandedTitle"></span>
+        </div>
+        <div class="spoiler_content" v-if="isSpoilerOpened">
+            <p><slot></slot></p>
+        </div>
+    </div>
+</script>
+<script type="text/x-template" id="video-html-player-widget">
+    <div :class="{'content-video': !isInOverlay}">
+        <video
+            preload="auto"
+            ref="videoPlayer"
+            :class="[
+                'content-video_player',
+                {
+                    'content-video_player__nofullscreen': isFullscreenDisabled,
+                }
+            ]" 
+            :poster="posterUrl"
+            disablePictureInPicture
+            :controlsList="`${isFullscreenDisabled ? 'nofullscreen' : ''} nodownload noremote`"
+            @play="videoPlaying"
+            @pause="videoPaused"
+            @click="toggleVideoPlaying"
+            @loadeddata="canPlay"
+        >   
+            <source :src="videoUrl">
+        </video>
+    </div>
+</script>
+
+
+<script type="text/x-template" id="page-loader-template">
+    <div class="overlay" v-if="isLoading">
+        <div class="page-spinner">
+            <div class="page-spinner_text">Загрузка содержимого...</div>
+        </div>
+    </div>
+</script>
+
+
+
+    <script type="text/x-template" id="app-template">
+        
+<div>
+    <div class="grid">
+        <div
+            class="grid_bg"
+            style="background-image: url(//webbrg-ru-cdn.lesta.ru/dcont/fb/image/bg_black_market__1920x1080.jpg);"
+        ></div>
+        
+        <div class="nav-link">
+            <a href="#" class="link link__back nav-link_item nav-link_item__left" @click="closeWindow" v-sound-hover v-sound-click="'play_01'">Назад</a>
+        </div>
+        
+        <div class="grid_scrolling" ref="gridScrolling" v-bar="{
+            useScrollbarPseudo: true,
+            useArrows: true,
+            wrapDraggerIntoContainer: true,
+            resizeDebounce: 50,
+            onScroll: scrollbarScroll,
+            onHover: scrollbarHover,
+            onMousedown: scrollbarMousedown}"
+        >
+            <div>
+                <div class="grid_container">
+                    <div class="user-generated" ref="userGenerated">
+                        
+
+
+
+
+    <h1>ЧЁРНЫЙ РЫНОК</h1>
+<h2>16 НОЯБРЯ – 22 НОЯБРЯ</h2>
+<p><img style="display: block; margin-left: auto; margin-right: auto;"src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/bm26_infopage_960x540.jpg"width="960"height="540" /></p>
+<p style="text-align: center;">Рад вновь видеть знакомые лица и приветствовать новые. Мне удалось собрать коллекцию редкостей, и пришло время некоторым из них обрести новых владельцев. Условия просты: достойная плата и немного благоразумия. Все наши сделки строго конфиденциальны. Господа, Чёрный рынок вновь открыт.</p>
+
+
+
+
+
+    <table>
+<tbody>
+<tr>
+<td style="vertical-align: middle; margin: 0px;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/special_offer_.png"width="940"height="1056" /></td>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Спецпредложение</h3>
+<p>Редкие товары не задерживаются у одного владельца навсегда. Сегодня среди предложений — <span class="highlight">премиум техника и необычное оборудование</span>. Плату определяю я: серебро, золото или свободный опыт. Новое предложение открывается <span class="highlight">в 20:00 по Москве</span>.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+
+
+
+
+    <h1>Чёрный гараж</h1>
+<p><img style="display: block; margin-left: auto; margin-right: auto;"src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/black_market_lootbox_back_infopage_900h356.jpg"width="895"height="356" /></p>
+<p style="text-align: center;">Порой случай делает выбор за нас. Трижды за время Чёрного рынка у вас будет возможность открыть ворота, которые скрывают редкую боевую машину. Если машина будет вам не по душе, то за отдельную плату можно заменить её на другую, но тоже случайную.</p>
+
+
+
+
+
+    <table>
+<tbody>
+<tr>
+<td style="vertical-align: middle;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/470x267_key.png"width="449"height="300" /></td>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Ключ от ворот</h3>
+<p>В Чёрный гараж просто так не попасть. Чтобы открыть ворота, понадобится особый ключ — приобрести его можно за золото. А дальше останется только открыть ворота и узнать, какая машина вас ждёт.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Право выбора</h3>
+<p>Ключ был использован по назначению — ворота открыты. За воротами скрыта случайная машина. Если она вам не подойдёт, то за дополнительную плату в серебре я готов показать вам другую машину, тоже случайную.</p>
+</td>
+<td style="vertical-align: middle;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/image_of_lots_470x267_2.png"width="470"height="314" /></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td style="vertical-align: middle;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/tank_garage_small_3.png"width="1000"height="436" /></td>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Вердикт</h3>
+<p>Все машины перед вами, но место в Ангаре уготовано <span class="highlight">лишь одной</span>. Выбирайте ту, с которой готовы продолжить путь, и заберите её до полуночи по Москве. Если решение не будет принято вовремя, я приму его за вас.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+
+
+
+
+    <h1>Чёрный аукцион</h1>
+<p><img style="display: block; margin-left: auto; margin-right: auto;"src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/images_for_the_auction_information_.png"width="900"height="356" /></p>
+<p style="text-align: center;">У редкостей есть занятное свойство: чем меньше их остаётся, тем яснее становится их ценность. Сегодня цену назначаю не я — это сделаете вы. Некоторые товары выставлены за серебро, другие — за золото или свободный опыт. Лотов немного, и каждый из них достанется тому, за кем останется самая высокая ставка.</p>
+
+
+
+
+
+    <table>
+<tbody>
+<tr>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Пересмотр ставки</h3>
+<p>Ставка не высечена в камне. Вы можете изменить её или забрать, прежде чем ударит молоток. Пока аукцион не завершился, ваши ресурсы всего лишь заморожены.</p>
+</td>
+<td style="vertical-align: middle;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/image-2026-7-29_11-11-30.png"width="400"height="267" /></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td style="vertical-align: middle;"><img src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/image-2026-7-29_11-10-2.png"width="470"height="122" /></td>
+<td style="vertical-align: middle;">
+<h3 style="margin-bottom: 0px;">Цена победы</h3>
+<p>В торгах последнее слово обычно остаётся за цифрами: лоты достанутся тем, чьи ставки окажутся выше. Но редкостей мало, а желающих хватает. Если на границе победы встретятся несколько равных предложений, преимущество получит тот, кто сделал свой выбор раньше.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+
+
+
+
+    <p><img style="display: block; margin-left: auto; margin-right: auto;"src="//webbrg-ru-cdn.lesta.ru/dcont/fb/image/black_market_infopage_character_image_.png"width="900"height="356" /></p>
+<h3 style="text-align: center; font-size: 36px; margin-top: 35px;">Я РАССКАЗАЛ ВСЁ, ЧТО СЛЕДОВАЛО ЗНАТЬ. ДАЛЬШЕ — ВАШ ХОД.</h3>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <PageLoader></PageLoader>
+</div>
+
+    </script>
+
+    <div id="app">
+        <div class="overlay" v-if="isLoading">
+        <div class="page-spinner">
+            <div class="page-spinner_text">Загрузка содержимого...</div>
+        </div>
+    </div>
+    </div>
+
+    <script src="//webbrg-ru-cdn.lesta.ru/static/3.11.0_8452abc280b7ce2a48bb020c5a06270ed4b6bc15/webbrg_static/promocontent/main.js"></script>
+
+        
+            
+
+    <noscript>
+        <iframe src="//www.googletagmanager.com/ns.html?id=GTM-MB2NS96"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer', 'GTM-MB2NS96');
+    </script>
+
+
+
+
+        
+    </body>
+</html>

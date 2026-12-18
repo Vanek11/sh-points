@@ -1,0 +1,6 @@
+<root>
+    <id>razlom.bm.dump</id>
+    <version>0.1.0</version>
+    <name>Razlom BM Dump</name>
+    <description>Read-only дампер Чёрного рынка для research: black_market_config из server settings (расписание офферов), коллекции ingameshop event_market*/random_goods/vehicles_container по токену клиента, баланс. Дампы в C:\Games\Tanki\bm_dump\, лог RZL_BM в python.log. Покупок нет, UI нет.</description>
+</root>

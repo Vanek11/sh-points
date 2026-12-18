@@ -1,0 +1,13 @@
+{
+ "clan_info_param": {
+  "status": 400,
+  "differs_from_own": true,
+  "primetime_fields": {},
+  "raw": "{\n    \"clan_id\": \"extra fields not permitted\"\n}"
+ },
+ "wgsh_clan_card": {
+  "status": 200,
+  "primetime_fields": {},
+  "raw": "{\"stronghold_level\": 10, \"elo_9\": 1000, \"elo_11\": 1000, \"sorties_in_28_days\": 1273, \"elo_4\": 1000, \"elo_2\": 1000, \"fort_battles_in_28_days\": 0, \"elo_10\": 1884, \"leagues\": [{\"emblem\": null, \"position\": null, \"max_vehicle_level\": 6, \"elo\": 1039, \"tooltip\": null, \"id\": null}, {\"emblem\": null, \"position\": 5, \"max_vehicle_level\": 8, \"elo\": 1729, \"tooltip\": null, \"id\": \"silver\"}, {\"emblem\": null, \"position\": 4, \"max_vehicle_level\": 10, \"elo\": 1884, \"tooltip\": null, \"id\": \"silver\"}], \"elo_3\": 1000, \"elo_8\": 1729, \"elo_7\": 1000, \"elo_1\": 1000, \"elo_5\": 1000, \"elo_6\": 1039, \"meta\": {\"generated\": \"2026-11-28T23:51:01\"}}"
+ }
+}

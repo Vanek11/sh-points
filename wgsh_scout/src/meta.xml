@@ -1,0 +1,6 @@
+<root>
+    <id>wgsh.scout</id>
+    <version>0.3.5</version>
+    <name>WGSH Scout</name>
+    <description>Разведчик мода очков составов: авторизуется на clientgw и strongholds (requests), дампит wgshevents и game_api в папку wgsh_scout_v2.</description>
+</root>

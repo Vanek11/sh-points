@@ -1,0 +1,6 @@
+<root>
+    <id>wgsh.points_net</id>
+    <version>1.0.3</version>
+    <name>SH: Очки составов Net</name>
+    <description>Серверная версия: очки славы спринта по составам клана. Вся логика сбора и агрегации данных на сервере, клиент только отображает готовый payload.</description>
+</root>

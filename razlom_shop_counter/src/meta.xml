@@ -1,0 +1,6 @@
+<root>
+    <id>razlom.shop.counter</id>
+    <version>0.6.1</version>
+    <name>Razlom Shop Counter</name>
+    <description>Панель закупки товаров Разлома за монеты Разлома с счётчиком (до 20), кнопка в меню «Моды» в ангаре, панель в родном браузере игры. авторизация токеном клиента, каталог /api/settings, покупка тем же API, что и страница магазина. Лог: RZL_SHOP в python.log.</description>
+</root>

@@ -1,0 +1,89 @@
+[20:00:39] monitor start, pylog offset=736692
+[20:03:24] === pylog +1586 ===
+2026-11-13 20:03:23.371: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - True
+2026-11-13 20:03:23.447: INFO: [frameworks.wulf.windows_system.window] Loading window: SFWindow(uniqueID=23, layer=5, decorator=None, content=None, viewKey=ViewKey[alias=store, name=store])
+2026-11-13 20:03:23.448: INFO: [gui.impl.pub.fullscreen_manager] Notification queue postpones by opening window SFWindow(uniqueID=23, layer=5, decorator=None, content=None, viewKey=ViewKey[alias=store, name=store])
+2026-11-13 20:03:23.688: INFO: [MTWebBrowser] INIT https://shop-ru-cdn.lesta.ru/portal_category, id: 3
+2026-11-13 20:03:23.688: INFO: [gui.game_control.BrowserController] CTRL: Creating a browser: 'store' - https://shop-ru-cdn.lesta.ru/portal_category
+2026-11-13 20:03:23.689: INFO: [MTWebBrowser] CREATE https://shop-ru-cdn.lesta.ru/portal_category id: 3
+2026-11-13 20:03:23.697: INFO: [MTWebBrowser] READY success: True https://shop-ru-cdn.lesta.ru/portal_category id: 3
+2026-11-13 20:03:23.697: INFO: [gui.game_control.BrowserController] CTRL: Ready to show: 'store' isLoaded: True 
+2026-11-13 20:03:23.697: INFO: [gui.game_control.BrowserController] CTRL: Showing a browser: 'store' - https://shop-ru-cdn.lesta.ru/portal_category
+2026-11-13 20:03:23.697: INFO: [gui.game_control.BrowserController] CTRL: Finished creating a browser: 'store'
+2026-11-13 20:03:23.697: INFO: [gui.game_control.BrowserController] CTRL: Triggering create of next browser from: 'store'
+2026-11-13 20:03:23.793: INFO: [MTWebBrowser] onTextureStateChanged isOk: True
+[20:03:26] === pylog +250 ===
+2026-11-13 20:03:24.242: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+2026-11-13 20:03:24.243: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+[20:04:23] === pylog +111 ===
+2026-11-13 20:04:22.406: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:04:25] === pylog +417 ===
+2026-11-13 20:04:24.879: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 788 battles
+2026-11-13 20:04:25.140: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"clan": {"tag": "-PHX-", "created_at": 1678018619000, "name": "Risen Phoenix", "emblem": "https://lesta.ru/clans/media/clans/emblems/cl_820/611820/emblem_128x128_client.png"}, "level": 10, "id": 6118
+[20:06:25] === pylog +231 ===
+2026-11-13 20:06:24.891: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo loaded for 436 clans
+2026-11-13 20:06:25.059: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 788)
+[20:07:05] === pylog +508 ===
+2026-11-13 20:07:02.913: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 254, 'prevRev': 253, 'prebattleInvites': {(9383331, 105): {u'comment': '\xd0\xb2 \xd0\x92\xd1\x8b\xd0\xbb\xd0\xb0\xd0\xb7\xd0\xba\xd1\x83 \xd0\xb2 X \xd0\xb4\xd0\xb8\xd0\xb2\xd0\xb8\xd0\xb7\xd0\xb8\xd0\xbe\xd0\xbd\xd0\xb5', 'count': 2, 'state': 1, u'creatorBadges': ([154], []), u'creatorDBID': 497241, u'creator': 'PLATON1388', u'creatorClanAbbrev': 'RMOVE', u'extraData': {}, u'type': 12, u'createTime': 1794589623}}}
+[20:11:33] === pylog +111 ===
+2026-11-13 20:11:32.763: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:11:35] === pylog +112 ===
+2026-11-13 20:11:35.403: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 790 battles
+[20:11:37] === pylog +305 ===
+2026-11-13 20:11:35.697: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"elo_leaderboards": [{"vehicle_level": 6, "required_battles_count": 50, "battles_count": 0, "position": null, "elo": 1259, "show_leaderboard": true}, {"vehicle_level": 8, "required_battles_count": 50
+[20:13:37] === pylog +105 ===
+2026-11-13 20:13:37.648: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo loaded for 437 clans
+2026-11-13 20:13:37.816: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 790)
+[20:13:40] === pylog +126 ===
+2026-11-13 20:13:37.816: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 790)
+[20:14:38] === pylog +508 ===
+2026-11-13 20:14:37.579: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 255, 'prevRev': 254, 'prebattleInvites': {(9383331, 105): {u'comment': '\xd0\xb2 \xd0\x92\xd1\x8b\xd0\xbb\xd0\xb0\xd0\xb7\xd0\xba\xd1\x83 \xd0\xb2 X \xd0\xb4\xd0\xb8\xd0\xb2\xd0\xb8\xd0\xb7\xd0\xb8\xd0\xbe\xd0\xbd\xd0\xb5', 'count': 3, 'state': 1, u'creatorBadges': ([154], []), u'creatorDBID': 497241, u'creator': 'PLATON1388', u'creatorClanAbbrev': 'RMOVE', u'extraData': {}, u'type': 12, u'createTime': 1794590077}}}
+[20:18:30] === pylog +296 ===
+2026-11-13 20:18:30.265: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 256, 'prevRev': 255, 'cache': {'activeOrders': {13: None}}}
+2026-11-13 20:18:30.344: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 257, 'prevRev': 256, 'cache': {'activeOrders': {14: None}}}
+[20:18:44] === pylog +111 ===
+2026-11-13 20:18:42.729: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:18:47] === pylog +417 ===
+2026-11-13 20:18:45.536: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 790 battles
+2026-11-13 20:18:45.797: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"id": 611820, "elo_leaderboards": [{"elo": 1259, "vehicle_level": 6, "required_battles_count": 50, "battles_count": 0, "show_leaderboard": true, "position": null}, {"elo": 1482, "vehicle_level": 8, "
+[20:19:20] === pylog +124 ===
+2026-11-13 20:19:18.268: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - True
+[20:19:22] === pylog +250 ===
+2026-11-13 20:19:20.421: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+2026-11-13 20:19:20.423: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+[20:19:48] === pylog +124 ===
+2026-11-13 20:19:46.625: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - True
+[20:20:02] === pylog +859 ===
+2026-11-13 20:20:02.271: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 258, 'prevRev': 257, 'cache': {'activeOrders': {13: {'duration': 7200, 'timeExpiration': 1794597601, 'factors': {1: 30, 5: 75, 7: 75, 8: 30, 9: 30, 12: 75, 13: 75, 14: 75, 15: 75, 16: 30, 17: 30, 18: 30, 19: 30, 20: 75, 21: 75, 22: 30, 24: 30, 27: 30, 29: 30, 30: 30, 32: 30, 36: 30, 37: 30, 42: 30, 43: 30, 46: 30, 50: 30}}}}}
+2026-11-13 20:20:02.365: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 259, 'prevRev': 258, 'cache': {'activeOrders': {14: {'duration': 7200, 'timeExpiration': 1794597601, 'factors': {1: 250, 5: 250, 7: 250, 8: 250, 9: 250, 12: 250, 13: 250, 14: 250, 15: 250, 16: 250, 17: 250, 18: 250, 19: 250, 20: 250, 21: 250, 22: 250, 24: 250, 27: 250, 29: 250, 30: 250, 32: 250, 36: 250, 37: 250, 42: 250, 43: 250, 46: 250, 50: 250}}}}}
+[20:20:17] === pylog +250 ===
+2026-11-13 20:20:15.859: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+2026-11-13 20:20:15.860: INFO: [Window] BW::Windowing::WindowController::handleKeyboardFocusEvent: window has focus - False
+[20:20:45] === pylog +231 ===
+2026-11-13 20:20:44.917: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo loaded for 437 clans
+2026-11-13 20:20:45.085: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 790)
+[20:25:53] === pylog +111 ===
+2026-11-13 20:25:53.157: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:25:55] === pylog +112 ===
+2026-11-13 20:25:55.896: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 790 battles
+[20:25:58] === pylog +305 ===
+2026-11-13 20:25:56.191: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"slots": [{"direction": "A", "building": {"type": "FINANCIAL_UNIT", "id": 1677567, "level": 10}, "id": 3020343, "position": 1}, {"direction": "A", "building": {"type": "MILITARY_SCHOOL", "id": 167763
+[20:27:55] === pylog +231 ===
+2026-11-13 20:27:55.470: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo loaded for 437 clans
+2026-11-13 20:27:55.638: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 790)
+[20:32:59] === pylog +111 ===
+2026-11-13 20:32:58.469: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:33:02] === pylog +417 ===
+2026-11-13 20:33:01.073: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 790 battles
+2026-11-13 20:33:01.314: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"slots": [{"id": 3020343, "position": 1, "direction": "A", "building": {"level": 10, "id": 1677567, "type": "FINANCIAL_UNIT"}}, {"id": 3020344, "position": 2, "direction": "A", "building": {"level": 
+[20:35:02] === pylog +231 ===
+2026-11-13 20:35:01.484: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo loaded for 437 clans
+2026-11-13 20:35:01.651: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS matched 474 battles (combat 475, journal 790)
+[20:35:13] === pylog +161 ===
+2026-11-13 20:35:13.656: INFO: [gui.shared.personality] onClientUpdate: diff = {'rev': 260, 'prevRev': 259, 'prebattleInvites': {(9383331, 105): {'state': 4}}}
+[20:40:10] === pylog +111 ===
+2026-11-13 20:40:08.952: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS combat pages done: 475 battles
+[20:40:12] === pylog +417 ===
+2026-11-13 20:40:11.523: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS journal pages done: 790 battles
+2026-11-13 20:40:11.785: NOTICE: [NOTE] (src\mod_wgsh_points.py, 35) SH_POINTS elo probe 611820 -> 200 {"slots": [{"id": 3020343, "position": 1, "direction": "A", "building": {"level": 10, "id": 1677567, "type": "FINANCIAL_UNIT"}}, {"id": 3020344, "position": 2, "direction": "A", "building": {"level": 
+[20:40:41] monitor end

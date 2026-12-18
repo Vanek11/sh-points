@@ -1,0 +1,174 @@
+icons/vehicle/small/-nation---tech_name-.png"
+  }, 
+  "default_category": "portal_category", 
+  "gold_recommendations": {
+   "label_exceeded_percent": 20, 
+   "max_count": 2
+  }, 
+  "superbanner": {
+   "limit": 5, 
+   "first_pagination_interval": 1000, 
+   "pagination_interval": 6000
+  }, 
+  "middle_bid_interval": 600, 
+  "trusted_time": "2026-11-15T19:01:21.107939+00:00", 
+  "user_active_limit": 180000, 
+  "account_limits_enabled": true, 
+  "any_amount_of_gold": {
+   "input_step": 100
+  }, 
+  "urls": {
+   "notification_base_url": "https://wot-shop-platform.wgcdn.co/wotshop_bucket/notifications/", 
+   "ps_main_page": "https://lesta.ru/shop/mt/main/", 
+   "eula": "https://legal.lesta.ru/eula/", 
+   "ps_gold_page": "https://lesta.ru/shop/mt/gold/", 
+   "account_password_reset": "https://lesta.ru/personal/password_reset/new/", 
+   "support_url": "https://lesta.ru/support/products/wot/", 
+   "signin_token": "https://lesta.ru/id/signin/token/", 
+   "notification_image_base_url": "https://wot-shop-platform.wgcdn.co/wotshop_bucket/notifications_images/"
+  }, 
+  "session_lifetime": 900, 
+  "debug": false, 
+  "realm": "ru", 
+  "category_lifetime": 300, 
+  "performance_mode": "DISABLED", 
+  "categories": [
+   {
+    "enabled": true, 
+    "techname": "featured", 
+    "product_categories": [
+     {
+      "techname": "featured", 
+      "links": {
+       "collection": {
+        "href": "/api/products/featured"
+       }
+      }
+     }
+    ]
+   }, 
+   {
+    "enabled": true, 
+    "techname": "event_market_landing", 
+    "product_categories": [
+     {
+      "techname": "event_market_landing", 
+      "links": {
+       "collection": {
+        "href": "/api/products/event_market_landing"
+       }
+      }
+     }
+    ]
+   }, 
+   {
+    "enabled": true, 
+    "techname": "service", 
+    "product_categories": [
+     {
+      "filtration": "serviceFilters", 
+      "techname": "optional_devices", 
+      "links": {
+       "collection": {
+        "href": "/api/products/optional_devices"
+       }
+      }
+     }, 
+     {
+      "techname": "equipment", 
+      "links": {
+       "collection": {
+        "href": "/api/products/equipment"
+       }
+      }
+     }, 
+     {
+      "filtration": "serviceFilters", 
+      "techname": "prebattle_instructions", 
+      "links": {
+       "collection": {
+        "href": "/api/products/prebattle_instructions"
+       }
+      }
+     }, 
+     {
+      "techname": "personal_reserves", 
+      "links": {
+       "collection": {
+        "href": "/api/products/personal_reserves"
+       }
+      }
+     }
+    ]
+   }, 
+   {
+    "enabled": true, 
+    "techname": "bons", 
+    "product_categories": [
+     {
+      "techname": "vehicles4bons", 
+      "links": {
+       "collection": {
+        "href": "/api/products/vehicles4bons"
+       }
+      }
+     }, 
+     {
+      "techname": "optional_devices4bons", 
+      "links": {
+       "collection": {
+        "href": "/api/products/optional_devices4bons"
+       }
+      }
+     }, 
+     {
+      "techname": "prebattle_instructions4bons", 
+      "links": {
+       "collection": {
+        "href": "/api/products/prebattle_instructions4bons"
+       }
+      }
+     }, 
+     {
+      "techname": "customization4bons", 
+      "links": {
+       "collection": {
+        "href": "/api/products/customization4bons"
+       }
+      }
+     }
+    ]
+   }, 
+   {
+    "techname": "telecom_tank_rental", 
+    "is_hidden": true, 
+    "enabled": true, 
+    "product_categories": [
+     {
+      "techname": "telecom_tank_rental", 
+      "links": {
+       "collection": {
+        "href": "/api/products/telecom_tank_rental"
+       }
+      }
+     }
+    ]
+   }
+  ], 
+  "layout": {
+   "max_range": 5, 
+   "min_cards_for_premium_action_block_item": 3, 
+   "min_cards_for_actions_segment": 2, 
+   "layout_types": [
+    {
+     "techname": "default", 
+     "fallback_layout": "3_usual_offers", 
+     "use_fallback_for_even_cards_number": false, 
+     "other_sizes": "3x1", 
+     "sizes": [
+      "4x2", 
+      "2x2"
+     ]
+    }, 
+    {
+     "techname": "her
